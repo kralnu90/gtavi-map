@@ -1,0 +1,2240 @@
+[
+{
+"id": "cheat-howto",
+"deck": "cheats",
+"kind": "info",
+"title": "How cheats work",
+"spoiler": 0,
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"confidence": "verified",
+"front": "Story first, then each cheat has its own challenge.",
+"back": "• The Cheats list appears in Progress → Cheats only after the final mission.\n• Each cheat then needs its own challenge (or finishing the story).\n• PS5: phone out (D-pad Up), hold L1 + R1, enter arrows.\n• Xbox: phone out (D-pad Up), hold LB + RB, enter arrows.\n• Any cheat stops saving and trophies/achievements for the session. Save first, play, then quit without saving.\n• Sources disagree on 61 vs 62 cheats: 61 are cross-checked here; 'Super Jump' is marked Disputed."
+},
+{
+"id": "cheat-250000",
+"deck": "cheats",
+"title": "$250,000",
+"category": "Player",
+"effect": "Puts $250,000 in your pocket. The only money cheat.",
+"unlock": "Finish the story",
+"sequence": [
+"U",
+"R",
+"D",
+"L",
+"U",
+"L",
+"D",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": "gtaboom.com says the unlock is 'make $250,000 from fenced goods'; gta6.mgame.gg reports Insider Gaming also lists a separate challenge. Most guides say finishing the story is enough.",
+"confidence": "code verified; unlock disputed",
+"status": "disputed-unlock",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-drunk",
+"deck": "cheats",
+"title": "Drunk",
+"category": "Player",
+"effect": "You and your partner are instantly drunk.",
+"unlock": "Spend $2,500 on alcohol",
+"sequence": [
+"U",
+"L",
+"R",
+"U",
+"U",
+"L",
+"R",
+"U",
+"L",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-raise-heat-level",
+"deck": "cheats",
+"title": "Raise Heat Level",
+"category": "Player",
+"effect": "Raises your heat across the whole map.",
+"unlock": "Lose a 3-star Wanted level 25 times",
+"sequence": [
+"L",
+"D",
+"R",
+"D",
+"U",
+"D",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-raise-wanted-level",
+"deck": "cheats",
+"title": "Raise Wanted Level",
+"category": "Player",
+"effect": "Adds Wanted stars.",
+"unlock": "Lose a 3-star Wanted level 50 times",
+"sequence": [
+"L",
+"D",
+"R",
+"D",
+"U",
+"R",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-unlimited-focus",
+"deck": "cheats",
+"title": "Unlimited Focus",
+"category": "Player",
+"effect": "Focus never drains.",
+"unlock": "Finish the story",
+"sequence": [
+"D",
+"U",
+"U",
+"D",
+"U",
+"D",
+"U",
+"D",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": "gtaboom.com says 'get 100 headshot kills'. Most guides say finishing the story is enough.",
+"confidence": "code verified; unlock disputed",
+"status": "disputed-unlock",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-no-fall-damage",
+"deck": "cheats",
+"title": "No Fall Damage",
+"category": "Player",
+"effect": "Falling no longer hurts.",
+"unlock": "Survive a 40-foot (12 m) freefall 20 times",
+"sequence": [
+"D",
+"U",
+"U",
+"U",
+"U",
+"U",
+"U",
+"U",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-parachute",
+"deck": "cheats",
+"title": "Parachute",
+"category": "Player",
+"effect": "Adds a parachute to your loadout.",
+"unlock": "Complete 50 skydives or BASE jumps from 300 ft or higher",
+"sequence": [
+"R",
+"U",
+"L",
+"U",
+"R",
+"U",
+"L",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-body-armor",
+"deck": "cheats",
+"title": "Body Armor",
+"category": "Player",
+"effect": "Adds body armor to your loadout.",
+"unlock": "Complete 100 workouts",
+"sequence": [
+"D",
+"U",
+"L",
+"U",
+"U",
+"U",
+"U",
+"U",
+"D",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-repair-vehicle",
+"deck": "cheats",
+"title": "Repair Vehicle",
+"category": "Player",
+"effect": "Fixes the vehicle you're in.",
+"unlock": "Win 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway",
+"sequence": [
+"R",
+"D",
+"D",
+"R",
+"D",
+"R",
+"R",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-unlimited-nitrous",
+"deck": "cheats",
+"title": "Unlimited Nitrous",
+"category": "Player",
+"effect": "Nitrous and fuel never run out.",
+"unlock": "Complete 50 stunt jumps",
+"sequence": [
+"R",
+"D",
+"D",
+"R",
+"D",
+"R",
+"R",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-max-ammo",
+"deck": "cheats",
+"title": "Max Ammo",
+"category": "Combat",
+"effect": "Tops up every weapon you carry.",
+"unlock": "Win 25 bronze-or-better shooting range medals",
+"sequence": [
+"D",
+"U",
+"R",
+"D",
+"L",
+"L",
+"U",
+"U",
+"D",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-infinite-ammo",
+"deck": "cheats",
+"title": "Infinite Ammo",
+"category": "Combat",
+"effect": "Ammo never runs out.",
+"unlock": "Win 25 silver-or-better shooting range medals",
+"sequence": [
+"D",
+"U",
+"R",
+"D",
+"L",
+"L",
+"U",
+"D",
+"D",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-no-reload",
+"deck": "cheats",
+"title": "No Reload",
+"category": "Combat",
+"effect": "Infinite ammo with no reloading.",
+"unlock": "Win 25 gold shooting range medals",
+"sequence": [
+"D",
+"U",
+"R",
+"D",
+"L",
+"L",
+"U",
+"D",
+"D",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-all-explosive-weapons",
+"deck": "cheats",
+"title": "All Explosive Weapons",
+"category": "Combat",
+"effect": "Gives every explosive weapon with full ammo.",
+"unlock": "Throw 100 grenades",
+"sequence": [
+"R",
+"U",
+"L",
+"U",
+"R",
+"U",
+"L",
+"U",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": "Insider Gaming (per gta6.mgame.gg) gave the Parachute code here. The code shown matches the five sources checked.",
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-incendiary-ammo",
+"deck": "cheats",
+"title": "Incendiary Ammo",
+"category": "Combat",
+"effect": "Your bullets set targets alight.",
+"unlock": "Burn 100 enemies with fire damage",
+"sequence": [
+"D",
+"U",
+"R",
+"D",
+"L",
+"D",
+"U",
+"R",
+"D",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-exploding-bottles",
+"deck": "cheats",
+"title": "Exploding Bottles",
+"category": "Combat",
+"effect": "Any bottle you damage explodes.",
+"unlock": "Throw 100 molotovs",
+"sequence": [
+"D",
+"U",
+"L",
+"L",
+"R",
+"D",
+"D",
+"U",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-explosive-shotgun",
+"deck": "cheats",
+"title": "Explosive Shotgun",
+"category": "Combat",
+"effect": "Gives a shotgun (Mason & Keen Shortstraw) firing explosive shells.",
+"unlock": "Hit 100 enemies with explosive damage",
+"sequence": [
+"D",
+"U",
+"R",
+"D",
+"L",
+"D",
+"U",
+"R",
+"D",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-hauners-h-at",
+"deck": "cheats",
+"title": "Hauners H-AT",
+"category": "Combat",
+"effect": "Adds the Hauners H-AT launcher to your loadout.",
+"unlock": "Blow up 100 vehicles",
+"sequence": [
+"R",
+"U",
+"L",
+"U",
+"R",
+"U",
+"L",
+"U",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-attack-force",
+"deck": "cheats",
+"title": "Attack Force",
+"category": "Combat",
+"effect": "Shots and punches launch people.",
+"unlock": "Finish the story",
+"sequence": [
+"D",
+"U",
+"L",
+"L",
+"R",
+"D",
+"D",
+"U",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": "gtaboom.com says 'kill or knock out 100 enemies with melee'. Most guides say finishing the story is enough.",
+"confidence": "code verified; unlock disputed",
+"status": "disputed-unlock",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-exploding-balls",
+"deck": "cheats",
+"title": "Exploding Balls",
+"category": "Combat",
+"effect": "Sports balls explode on impact.",
+"unlock": "Hit 20 enemies with explosive damage",
+"sequence": [
+"D",
+"U",
+"L",
+"L",
+"R",
+"D",
+"D",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-vehicle-force",
+"deck": "cheats",
+"title": "Vehicle Force",
+"category": "Combat",
+"effect": "People your vehicle hits fly into the air.",
+"unlock": "Kill 25 enemies with a vehicle",
+"sequence": [
+"D",
+"U",
+"L",
+"L",
+"R",
+"D",
+"L",
+"U",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-interstate-ambulance",
+"deck": "cheats",
+"title": "Interstate Ambulance",
+"category": "Spawn Vehicle",
+"effect": "Spawns an ambulance.",
+"unlock": "Discover the Interstate Ambulance (Progress menu)",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"R",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-airboat-09",
+"deck": "cheats",
+"title": "Airboat 09",
+"category": "Spawn Vehicle",
+"effect": "Spawns an airboat.",
+"unlock": "Complete 5 survival challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"D",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-bravado-banshee",
+"deck": "cheats",
+"title": "Bravado Banshee",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Banshee sports car.",
+"unlock": "Complete all combat challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"U",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-tuff-bmx",
+"deck": "cheats",
+"title": "Tuff BMX",
+"category": "Spawn Vehicle",
+"effect": "Spawns a BMX bike.",
+"unlock": "Complete 5 fitness challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"L",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-maibatsu-boomazoom",
+"deck": "cheats",
+"title": "Maibatsu Boomazoom",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Boomazoom.",
+"unlock": "Complete 5 shopping challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"L",
+"U",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-nagasaki-carbon-rs",
+"deck": "cheats",
+"title": "Nagasaki Carbon RS",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Carbon RS motorbike.",
+"unlock": "Complete all exploration challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"L",
+"U",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-65-vapid-dominator",
+"deck": "cheats",
+"title": "'65 Vapid Dominator",
+"category": "Spawn Vehicle",
+"effect": "Spawns a classic '65 Dominator.",
+"unlock": "Complete all fitness challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"L",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-progen-emerus",
+"deck": "cheats",
+"title": "Progen Emerus",
+"category": "Spawn Vehicle",
+"effect": "Spawns an Emerus supercar.",
+"unlock": "Complete all vehicle challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-inflatable-flamingo",
+"deck": "cheats",
+"title": "Inflatable Flamingo",
+"category": "Spawn Vehicle",
+"effect": "Spawns an inflatable flamingo.",
+"unlock": "Destroy 50 cocaine flamingos",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"D",
+"U",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-mtl-pumper",
+"deck": "cheats",
+"title": "MTL Pumper",
+"category": "Spawn Vehicle",
+"effect": "Spawns a fire truck.",
+"unlock": "Discover the MTL Pumper (Progress menu)",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"R",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-vapid-stanier-g2-taxi",
+"deck": "cheats",
+"title": "Vapid Stanier G2 Taxi",
+"category": "Spawn Vehicle",
+"effect": "Spawns a taxi.",
+"unlock": "Complete 5 sports challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"R",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-hauners-p-996-lazer",
+"deck": "cheats",
+"title": "Hauners P-996 Lazer",
+"category": "Spawn Vehicle",
+"effect": "Spawns a fighter jet.",
+"unlock": "Complete every challenge",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"U",
+"U",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-hvy-bulldozer",
+"deck": "cheats",
+"title": "HVY Bulldozer",
+"category": "Spawn Vehicle",
+"effect": "Spawns a bulldozer.",
+"unlock": "Discover the HVY Bulldozer (Progress menu)",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"R",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-lapwing-mallard",
+"deck": "cheats",
+"title": "Lapwing Mallard",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Mallard plane.",
+"unlock": "Complete 5 vehicle challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"U",
+"U",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-brimstone-golfer",
+"deck": "cheats",
+"title": "Brimstone Golfer",
+"category": "Spawn Vehicle",
+"effect": "Spawns a golf cart.",
+"unlock": "Complete all sports challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"U",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-hauners-rhino-tank",
+"deck": "cheats",
+"title": "Hauners Rhino Tank",
+"category": "Spawn Vehicle",
+"effect": "Spawns a tank.",
+"unlock": "Complete all survival challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"L",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": "Some lists (PowerPyx, per gta6.mgame.gg and guiasgta6.com) give the Lapwing Mallard's code by mistake. The code shown matches the five sources checked.",
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-maibatsu-sanchez",
+"deck": "cheats",
+"title": "Maibatsu Sanchez",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Sanchez dirt bike.",
+"unlock": "Complete 5 criminal challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"L",
+"R",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-nagasaki-sea-sparrow",
+"deck": "cheats",
+"title": "Nagasaki Sea Sparrow",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Sea Sparrow helicopter.",
+"unlock": "Complete 5 exploration challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"U",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-speeder-700-gt",
+"deck": "cheats",
+"title": "Speeder 700 GT",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Speeder boat.",
+"unlock": "Complete 5 combat challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"D",
+"U",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-truffade-thrax",
+"deck": "cheats",
+"title": "Truffade Thrax",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Thrax hypercar.",
+"unlock": "Complete all shopping challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"R",
+"U",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-western-zombie-bobber",
+"deck": "cheats",
+"title": "Western Zombie Bobber",
+"category": "Spawn Vehicle",
+"effect": "Spawns a Zombie Bobber motorbike.",
+"unlock": "Complete all criminal challenges",
+"sequence": [
+"L",
+"U",
+"R",
+"D",
+"L",
+"L",
+"U",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-move-time-forward",
+"deck": "cheats",
+"title": "Move Time Forward",
+"category": "Environment",
+"effect": "Jumps the clock forward.",
+"unlock": "Find 10 luxury watches",
+"sequence": [
+"D",
+"R",
+"U",
+"D",
+"R",
+"U",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-pause-time-of-day",
+"deck": "cheats",
+"title": "Pause Time of Day",
+"category": "Environment",
+"effect": "Freezes the clock.",
+"unlock": "Find 20 luxury watches",
+"sequence": [
+"D",
+"R",
+"U",
+"D",
+"R",
+"U",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-cycle-weather",
+"deck": "cheats",
+"title": "Cycle Weather",
+"category": "Environment",
+"effect": "Switches to the next weather type.",
+"unlock": "Finish the story",
+"sequence": [
+"D",
+"R",
+"U",
+"D",
+"R",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": "gtaboom.com (and, per gta6.mgame.gg, Insider Gaming and PC Guide) say you must also reveal the whole map. If it doesn't work after the credits, uncover the map.",
+"confidence": "code verified; unlock disputed",
+"status": "disputed-unlock",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-golden-hour",
+"deck": "cheats",
+"title": "Golden Hour",
+"category": "Screen Filter",
+"effect": "Golden tint, widescreen look.",
+"unlock": "Spend 4 hours holding hands with your partner",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"U",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-powdered-sugar",
+"deck": "cheats",
+"title": "Powdered Sugar",
+"category": "Screen Filter",
+"effect": "White world with sparkly highlights.",
+"unlock": "Scan all the space debris with WAiNK",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"U",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-pinhole",
+"deck": "cheats",
+"title": "Pinhole",
+"category": "Screen Filter",
+"effect": "Pinhole-camera look.",
+"unlock": "Clear 25 gang operations with your partner",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"U",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-neon-jungle",
+"deck": "cheats",
+"title": "Neon Jungle",
+"category": "Screen Filter",
+"effect": "Neon highlights everywhere.",
+"unlock": "Discover all 16 Girlypop vehicles",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"U",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-yesteryear",
+"deck": "cheats",
+"title": "Yesteryear",
+"category": "Screen Filter",
+"effect": "Black-and-white old-TV look.",
+"unlock": "Discover the Ridgway",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"R",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-cataclysm",
+"deck": "cheats",
+"title": "Cataclysm",
+"category": "Screen Filter",
+"effect": "Murky, smoky world.",
+"unlock": "Discover Martha's Vamos (Progress menu)",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"R",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-videotape",
+"deck": "cheats",
+"title": "Videotape",
+"category": "Screen Filter",
+"effect": "Old videotape look.",
+"unlock": "Complete 50 activities with your partner",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"R",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-dark-mirror",
+"deck": "cheats",
+"title": "Dark Mirror",
+"category": "Screen Filter",
+"effect": "Upside-down, dark picture.",
+"unlock": "Make $500,000 selling vehicles",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"R",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-migraine",
+"deck": "cheats",
+"title": "Migraine",
+"category": "Screen Filter",
+"effect": "Blurred, warped picture.",
+"unlock": "Survive 6 minutes at a 6-star Wanted level",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"D",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-dollhouse",
+"deck": "cheats",
+"title": "Dollhouse",
+"category": "Screen Filter",
+"effect": "Bright colours, narrow picture.",
+"unlock": "Spend 8 hours with your partner",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"D",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-bubblegum",
+"deck": "cheats",
+"title": "Bubblegum",
+"category": "Screen Filter",
+"effect": "Purple and yellow with sparkles.",
+"unlock": "Find all 24 Vice City Flamingos cards",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"D",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-fast-forward",
+"deck": "cheats",
+"title": "Fast Forward",
+"category": "Screen Filter",
+"effect": "Motion blur and racing clouds.",
+"unlock": "Complete 50 meditations",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"D",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-fisheye",
+"deck": "cheats",
+"title": "Fisheye",
+"category": "Screen Filter",
+"effect": "Fisheye lens.",
+"unlock": "Catch 100 fish",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"L",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-faded-glory",
+"deck": "cheats",
+"title": "Faded Glory",
+"category": "Screen Filter",
+"effect": "Old colour-TV look.",
+"unlock": "Rob 50 stores with your partner",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"L",
+"R"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-pixel-art",
+"deck": "cheats",
+"title": "Pixel Art",
+"category": "Screen Filter",
+"effect": "Pixelated picture.",
+"unlock": "Make $250,000 selling collectibles",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"L",
+"D"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-hellscape",
+"deck": "cheats",
+"title": "Hellscape",
+"category": "Screen Filter",
+"effect": "Red and orange with heat haze.",
+"unlock": "Steal 100 police vehicles",
+"sequence": [
+"D",
+"D",
+"U",
+"R",
+"R",
+"U",
+"L",
+"L",
+"L",
+"L"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"disagreement": null,
+"confidence": "verified",
+"status": "verified",
+"sources": [
+"gtaside.com",
+"gtaboom.com",
+"guiasgta6.com",
+"chatexploded.com",
+"gta6.mgame.gg"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "cheat-super-jump",
+"deck": "cheats",
+"title": "Super Jump",
+"category": "Player",
+"effect": "Reportedly: jump much higher with no fall damage.",
+"unlock": "Reportedly: jump a vehicle 15 m+ over a drawbridge 50 times",
+"sequence": [
+"D",
+"U",
+"U",
+"D",
+"U",
+"D",
+"U",
+"D",
+"U",
+"U"
+],
+"entry": {
+"ps5": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold L1 + R1, then press the arrows.",
+"xbox": "Press Up on the D-pad to take out the phone. On the phone's home screen, hold LB + RB, then press the arrows."
+},
+"warning": "While any cheat is on, the game stops saving and trophies/achievements stop for that session. Quit without saving and reload to go back to normal. Cheats only work after the story is finished and the cheat is unlocked in Progress → Cheats.",
+"status": "disputed",
+"confidence": "disputed",
+"disagreement": "Only gtaboom.com and chatexploded.com list this (they count 62 cheats). gtaside.com, guiasgta6.com and gta6.mgame.gg list 61 and don't include it; mgame says no other guide it checked has it. It may not exist.",
+"sources": [
+"gtaboom.com",
+"chatexploded.com"
+],
+"checked": "2026-12-18",
+"spoiler": 0
+}
+]

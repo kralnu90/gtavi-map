@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0d1117">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex, nofollow">
+<title>Kris's Leonida Map</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="map" aria-label="Map of Leonida"></div>
+
+<div id="topbar">
+  <button id="searchBtn" class="search-pill" aria-label="Search places, markers and categories">🔍 <span>Search Leonida…</span></button>
+</div>
+
+<div id="mapctl" aria-label="Map controls">
+  <button id="zin" class="fab" aria-label="Zoom in">+</button>
+  <button id="zout" class="fab" aria-label="Zoom out">−</button>
+  <button id="north" class="fab" aria-label="Reset view to north and whole map">⌂</button>
+  <button id="jump" class="fab small" aria-label="Jump to district">📍</button>
+  <button id="legendBtn" class="fab small" aria-label="Map legend">🔑</button>
+  <button id="layersBtn" class="fab small" aria-label="Quick layers">🗂</button>
+</div>
+
+<div id="offlineBadge" hidden>Offline</div>
+
+<section id="sheet" class="sheet" data-state="closed" aria-live="polite">
+  <div class="sheet-handle" id="sheetHandle"><div class="grip"></div></div>
+  <header class="sheet-head">
+    <button id="sheetBack" class="icon-btn" aria-label="Back">‹</button>
+    <h2 id="sheetTitle"></h2>
+    <button id="sheetClose" class="icon-btn" aria-label="Close panel">✕</button>
+  </header>
+  <div id="sheetBody" class="sheet-body"></div>
+</section>
+
+<nav id="tabs" aria-label="Sections">
+  <button data-tab="map" class="on"><span>🗺</span>Map</button>
+  <button data-tab="goodies"><span>💎</span>Goodies</button>
+  <button data-tab="cards"><span>🃏</span>Cards</button>
+  <button data-tab="complete"><span>💯</span>100%</button>
+  <button data-tab="mine"><span>⭐</span>Mine</button>
+  <button data-tab="settings"><span>⚙️</span>Settings</button>
+</nav>
+
+<div id="toast" role="status" hidden></div>
+<div id="modal" hidden></div>
+<input type="file" id="fileIn" accept="application/json,.json" hidden>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
