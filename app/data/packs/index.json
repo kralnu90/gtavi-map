@@ -1,0 +1,24 @@
+{
+ "night-compact": {
+  "name": "Night map \u2014 Compact",
+  "desc": "Whole Leonida, sharp to neighbourhood zoom, all building footprints. Street zoom is softer.",
+  "bytes": 29590529,
+  "count": 7009,
+  "version": "a7c6ca56a0"
+ },
+ "night-detailed": {
+  "name": "Night map \u2014 Detailed (recommended)",
+  "desc": "Everything in Compact plus the sharpest street-level tiles.",
+  "requires": "night-compact",
+  "bytes": 39832730,
+  "count": 6720,
+  "version": "4a51973786"
+ },
+ "day": {
+  "name": "Day map style (optional)",
+  "desc": "The light Day base map at every zoom.",
+  "bytes": 82459076,
+  "count": 8998,
+  "version": "27f6c711b9"
+ }
+}

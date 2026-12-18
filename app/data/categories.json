@@ -1,0 +1,898 @@
+{
+"groups": [
+{
+"key": "collect",
+"name": "Collectibles",
+"icon": "🃏",
+"kinds": [
+"card",
+"scoop",
+"package",
+"meteorite",
+"magazine",
+"waink",
+"flamingo",
+"streetart",
+"clothing",
+"underwater",
+"bookswap",
+"playlist",
+"bottle",
+"mural"
+]
+},
+{
+"key": "money",
+"name": "Money & loot",
+"icon": "💰",
+"kinds": [
+"loot",
+"safe",
+"towatm",
+"doubloon",
+"treasure",
+"watch"
+]
+},
+{
+"key": "secrets",
+"name": "Secrets & easter eggs",
+"icon": "🥚",
+"kinds": [
+"easteregg",
+"other"
+]
+},
+{
+"key": "rides",
+"name": "Rides & vehicles",
+"icon": "🚗",
+"kinds": [
+"vehicle",
+"modshop",
+"rental"
+]
+},
+{
+"key": "gear",
+"name": "Gear & weapons",
+"icon": "🧨",
+"kinds": [
+"weapon",
+"gunshop"
+]
+},
+{
+"key": "activities",
+"name": "Activities",
+"icon": "🏁",
+"kinds": [
+"bridge",
+"stunt",
+"hoop",
+"basejump",
+"leisure",
+"race",
+"arcade",
+"drone",
+"knife",
+"fishing",
+"range",
+"meditation"
+]
+},
+{
+"key": "crime",
+"name": "Crime & robberies",
+"icon": "💀",
+"kinds": [
+"store",
+"gang",
+"fence",
+"smash",
+"bank",
+"kittylab",
+"payday"
+]
+},
+{
+"key": "encounters",
+"name": "Encounters",
+"icon": "❗",
+"kinds": [
+"event"
+]
+},
+{
+"key": "wildlife",
+"name": "Wildlife",
+"icon": "🦌",
+"kinds": [
+"hunting"
+]
+},
+{
+"key": "properties",
+"name": "Properties & garages",
+"icon": "🏠",
+"kinds": [
+"safehouse"
+]
+},
+{
+"key": "style",
+"name": "Style: clothes, hair, tattoos",
+"icon": "👕",
+"kinds": [
+"style_clothes",
+"style_hair",
+"style_shoes",
+"style_tattoo"
+]
+},
+{
+"key": "shops",
+"name": "Shops",
+"icon": "🛍",
+"kinds": [
+"electronics"
+]
+},
+{
+"key": "food",
+"name": "Food & drink",
+"icon": "🍔",
+"kinds": [
+"food"
+]
+},
+{
+"key": "services",
+"name": "Services",
+"icon": "🛠",
+"kinds": [
+"atm",
+"civic",
+"evcharger",
+"gas",
+"hotel",
+"carwash"
+]
+},
+{
+"key": "transport",
+"name": "Transport",
+"icon": "🚉",
+"kinds": [
+"transport"
+]
+},
+{
+"key": "places",
+"name": "Places & landmarks",
+"icon": "🏛",
+"kinds": [
+"building",
+"shop",
+"nature"
+]
+}
+],
+"kinds": {
+"flamingo": {
+"key": "flamingo",
+"name": "Cocaine flamingos",
+"colour": "#ff6fae",
+"icon": "🦩",
+"group": "collect",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 125
+},
+"card": {
+"key": "card",
+"name": "Collectible cards",
+"colour": "#ffd166",
+"icon": "🃏",
+"group": "collect",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 598
+},
+"scoop": {
+"key": "scoop",
+"name": "SCOOP containers",
+"colour": "#fb8500",
+"icon": "🧰",
+"group": "collect",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 385
+},
+"waink": {
+"key": "waink",
+"name": "WAiNK scans",
+"colour": "#7ae582",
+"icon": "📷",
+"group": "collect",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 127
+},
+"magazine": {
+"key": "magazine",
+"name": "Magazines, books and comics",
+"colour": "#c77dff",
+"icon": "📚",
+"group": "collect",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 189
+},
+"meditation": {
+"key": "meditation",
+"name": "Meditation spots",
+"colour": "#4cc9f0",
+"icon": "🧘",
+"group": "activities",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 11
+},
+"underwater": {
+"key": "underwater",
+"name": "Underwater discoveries",
+"colour": "#2a9df4",
+"icon": "🐚",
+"group": "collect",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 33
+},
+"playlist": {
+"key": "playlist",
+"name": "Unique playlists",
+"colour": "#e76f51",
+"icon": "🎵",
+"group": "collect",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 7
+},
+"hoop": {
+"key": "hoop",
+"name": "Basketball hoops",
+"colour": "#fb8500",
+"icon": "🏀",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 100
+},
+"stunt": {
+"key": "stunt",
+"name": "Stunts and stunt jumps",
+"colour": "#ef476f",
+"icon": "🏍",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 130
+},
+"race": {
+"key": "race",
+"name": "Races",
+"colour": "#06d6a0",
+"icon": "🏁",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 56
+},
+"drone": {
+"key": "drone",
+"name": "Drone time trials",
+"colour": "#90e0ef",
+"icon": "🛸",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 42
+},
+"range": {
+"key": "range",
+"name": "Shooting ranges",
+"colour": "#adb5bd",
+"icon": "🔫",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 15
+},
+"arcade": {
+"key": "arcade",
+"name": "Video games, pool and mini golf",
+"colour": "#b8c0ff",
+"icon": "🕹",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 51
+},
+"gang": {
+"key": "gang",
+"name": "Gang operations",
+"colour": "#d62828",
+"icon": "💀",
+"group": "crime",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 44
+},
+"bank": {
+"key": "bank",
+"name": "Banks and vaults",
+"colour": "#e9c46a",
+"icon": "🏦",
+"group": "crime",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 22
+},
+"smash": {
+"key": "smash",
+"name": "Smash 'n' Grabs",
+"colour": "#f77f00",
+"icon": "💎",
+"group": "crime",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 35
+},
+"store": {
+"key": "store",
+"name": "Stores to stick up",
+"colour": "#8ecae6",
+"icon": "🏪",
+"group": "crime",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 87
+},
+"fence": {
+"key": "fence",
+"name": "Fences and Pay n Spray",
+"colour": "#9a8c98",
+"icon": "🔧",
+"group": "crime",
+"trackable": true,
+"completion": true,
+"goodie": false,
+"count": 36
+},
+"kittylab": {
+"key": "kittylab",
+"name": "Kitty Litter labs",
+"colour": "#c86bfa",
+"icon": "🐱",
+"group": "crime",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 20
+},
+"loot": {
+"key": "loot",
+"name": "Yellow loot boxes",
+"colour": "#ffe066",
+"icon": "🎁",
+"group": "money",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 982
+},
+"doubloon": {
+"key": "doubloon",
+"name": "Doubloons",
+"colour": "#d4a373",
+"icon": "🪙",
+"group": "money",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 80
+},
+"watch": {
+"key": "watch",
+"name": "Luxury watches",
+"colour": "#e0e1dd",
+"icon": "⌚",
+"group": "money",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 43
+},
+"clothing": {
+"key": "clothing",
+"name": "Clothing pickups",
+"colour": "#f28482",
+"icon": "👕",
+"group": "collect",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 87
+},
+"easteregg": {
+"key": "easteregg",
+"name": "Secrets and easter eggs",
+"colour": "#b5e48c",
+"icon": "🥚",
+"group": "secrets",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 278
+},
+"other": {
+"key": "other",
+"name": "Other",
+"colour": "#ffffff",
+"icon": "📍",
+"group": "secrets",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 65
+},
+"package": {
+"key": "package",
+"name": "Hidden packages",
+"colour": "#ffb703",
+"icon": "📦",
+"group": "collect",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 344
+},
+"meteorite": {
+"key": "meteorite",
+"name": "Meteorites",
+"colour": "#b5179e",
+"icon": "☄️",
+"group": "collect",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 327
+},
+"treasure": {
+"key": "treasure",
+"name": "Treasures",
+"colour": "#e0a100",
+"icon": "💰",
+"group": "money",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 60
+},
+"bottle": {
+"key": "bottle",
+"name": "Messages in a bottle",
+"colour": "#48cae4",
+"icon": "🍾",
+"group": "collect",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 6
+},
+"bookswap": {
+"key": "bookswap",
+"name": "Book swaps",
+"colour": "#9d4edd",
+"icon": "📖",
+"group": "collect",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 8
+},
+"mural": {
+"key": "mural",
+"name": "1010 murals",
+"colour": "#ff5d8f",
+"icon": "🎨",
+"group": "collect",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 5
+},
+"streetart": {
+"key": "streetart",
+"name": "Ahol Street Art",
+"colour": "#06d6a0",
+"icon": "🖌️",
+"group": "collect",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 112
+},
+"vehicle": {
+"key": "vehicle",
+"name": "Standout vehicles",
+"colour": "#f72585",
+"icon": "🚗",
+"group": "rides",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 849
+},
+"bridge": {
+"key": "bridge",
+"name": "Under the bridge",
+"colour": "#4361ee",
+"icon": "🌉",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 202
+},
+"knife": {
+"key": "knife",
+"name": "Knife flights",
+"colour": "#4895ef",
+"icon": "🔪",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 40
+},
+"basejump": {
+"key": "basejump",
+"name": "BASE jumps and parachuting",
+"colour": "#3a86ff",
+"icon": "🪂",
+"group": "activities",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 64
+},
+"fishing": {
+"key": "fishing",
+"name": "Fishing spots",
+"colour": "#00b4d8",
+"icon": "🎣",
+"group": "activities",
+"trackable": true,
+"completion": false,
+"goodie": false,
+"count": 39
+},
+"hunting": {
+"key": "hunting",
+"name": "Hunting",
+"colour": "#6a994e",
+"icon": "🏹",
+"group": "wildlife",
+"trackable": true,
+"completion": false,
+"goodie": false,
+"count": 87
+},
+"event": {
+"key": "event",
+"name": "Random events",
+"colour": "#ff006e",
+"icon": "❗",
+"group": "encounters",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 1028
+},
+"safe": {
+"key": "safe",
+"name": "Safes",
+"colour": "#c9a227",
+"icon": "🔐",
+"group": "money",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 334
+},
+"towatm": {
+"key": "towatm",
+"name": "Towable ATMs",
+"colour": "#2ec4b6",
+"icon": "🏧",
+"group": "money",
+"trackable": true,
+"completion": false,
+"goodie": true,
+"count": 121
+},
+"payday": {
+"key": "payday",
+"name": "Payday loans",
+"colour": "#bc6c25",
+"icon": "💵",
+"group": "crime",
+"trackable": true,
+"completion": false,
+"goodie": false,
+"count": 7
+},
+"weapon": {
+"key": "weapon",
+"name": "Weapon pickups",
+"colour": "#8d99ae",
+"icon": "🧨",
+"group": "gear",
+"trackable": true,
+"completion": true,
+"goodie": true,
+"count": 362
+},
+"safehouse": {
+"key": "safehouse",
+"name": "Safehouses",
+"colour": "#ffd60a",
+"icon": "🏠",
+"group": "properties",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 28
+},
+"food": {
+"key": "food",
+"name": "Food, bars and clubs",
+"colour": "#ff9f1c",
+"icon": "🍔",
+"group": "food",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 486
+},
+"hotel": {
+"key": "hotel",
+"name": "Hotels",
+"colour": "#f15bb5",
+"icon": "🛏",
+"group": "services",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 28
+},
+"transport": {
+"key": "transport",
+"name": "Transport",
+"colour": "#00bbf9",
+"icon": "🚉",
+"group": "transport",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 582
+},
+"civic": {
+"key": "civic",
+"name": "Police, hospitals and government",
+"colour": "#577590",
+"icon": "🏛",
+"group": "services",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 128
+},
+"leisure": {
+"key": "leisure",
+"name": "Leisure and sport",
+"colour": "#9b5de5",
+"icon": "🎡",
+"group": "activities",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 62
+},
+"nature": {
+"key": "nature",
+"name": "Natural features",
+"colour": "#52b788",
+"icon": "🌴",
+"group": "places",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 51
+},
+"building": {
+"key": "building",
+"name": "Buildings and landmarks",
+"colour": "#ced4da",
+"icon": "🏢",
+"group": "places",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 530
+},
+"style_clothes": {
+"key": "style_clothes",
+"name": "Clothes shops",
+"colour": "#80ed99",
+"icon": "👕",
+"group": "style",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 67
+},
+"style_shoes": {
+"key": "style_shoes",
+"name": "Shoe shops",
+"colour": "#80ed99",
+"icon": "👟",
+"group": "style",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 17
+},
+"style_hair": {
+"key": "style_hair",
+"name": "Hair salons",
+"colour": "#80ed99",
+"icon": "💈",
+"group": "style",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 18
+},
+"style_tattoo": {
+"key": "style_tattoo",
+"name": "Tattoo parlours",
+"colour": "#80ed99",
+"icon": "🖋",
+"group": "style",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 11
+},
+"gunshop": {
+"key": "gunshop",
+"name": "Ammu-Nation (guns)",
+"colour": "#80ed99",
+"icon": "🔫",
+"group": "gear",
+"trackable": false,
+"completion": false,
+"goodie": true,
+"count": 24
+},
+"atm": {
+"key": "atm",
+"name": "ATMs",
+"colour": "#80ed99",
+"icon": "🏧",
+"group": "services",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 192
+},
+"evcharger": {
+"key": "evcharger",
+"name": "EV chargers",
+"colour": "#80ed99",
+"icon": "🔌",
+"group": "services",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 124
+},
+"gas": {
+"key": "gas",
+"name": "Gas stations",
+"colour": "#80ed99",
+"icon": "⛽",
+"group": "services",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 58
+},
+"modshop": {
+"key": "modshop",
+"name": "Mod shops",
+"colour": "#80ed99",
+"icon": "🔧",
+"group": "rides",
+"trackable": false,
+"completion": false,
+"goodie": true,
+"count": 14
+},
+"rental": {
+"key": "rental",
+"name": "Vehicle rental",
+"colour": "#80ed99",
+"icon": "🚙",
+"group": "rides",
+"trackable": false,
+"completion": false,
+"goodie": true,
+"count": 8
+},
+"carwash": {
+"key": "carwash",
+"name": "Car washes",
+"colour": "#80ed99",
+"icon": "🧽",
+"group": "services",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 6
+},
+"electronics": {
+"key": "electronics",
+"name": "Electronics shops",
+"colour": "#80ed99",
+"icon": "📱",
+"group": "shops",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 20
+},
+"shop": {
+"key": "shop",
+"name": "Shop",
+"colour": "#ffffff",
+"icon": "📍",
+"group": "places",
+"trackable": false,
+"completion": false,
+"goodie": false,
+"count": 78
+}
+}
+}

@@ -1,0 +1,32 @@
+# NOTES.md — credits and licences
+
+## People and AIs
+
+- **Kris** — idea, design and testing.
+- **Claude** (an AI by Anthropic) — builder: data pipeline, app code, card research and writing, tests.
+- **Muse** (an AI by Meta) — producer and brief writer.
+- Gemini — not involved in this build (no art or imagery was made), so it isn't credited.
+
+In-app credit (Settings → About):
+> Ideas, design and testing by Kris. Built with Claude, an AI by Anthropic. Produced with Muse, an AI by Meta.
+
+## Third-party data, fonts, icons and libraries
+
+| What | Used for | Licence | Link |
+|---|---|---|---|
+| Open GTA 6 Map (fbritoferreira) | Base-map tiles, markers, places, categories, districts, railways | CC BY 4.0 | https://github.com/fbritoferreira/gta6 |
+| GTADB — GTA VI Landmarks Data | Building names, landmark tags (ENTERABLE) | CC BY 4.0 | https://map.gtadb.org |
+| GTADB — GTA VI Map Tiles | Measured only (building shade), not bundled | CC BY 4.0 | https://map.gtadb.org |
+| MapLibre GL JS 5.24.2 | Map rendering | BSD-3-Clause | https://maplibre.org |
+| Open Sans Bold (glyph PBFs via openmaptiles/fonts) | Map label font | Apache 2.0 | https://github.com/openmaptiles/fonts |
+| geojson-vt 3 / vt-pbf | Build-time vector tiling (not shipped) | ISC / MIT | npm |
+| OpenCV, NumPy, Shapely, Pillow | Build-time tracing and data scripts (not shipped) | Apache 2.0 / BSD / BSD / HPND | PyPI |
+| Icons | System emoji only; no icon set is bundled | — | — |
+
+No Rockstar Games or Take-Two material (screenshots, logos, fonts, key art, leaked assets) is used. This is an unofficial, personal fan tool, not affiliated with or endorsed by them.
+
+Full provenance, counts and rights notes: see `DATA_SOURCES.md`.
+
+## Project rules (from the brief)
+
+Personal use only. No accounts, ads, analytics, tracking or backend. No paid services. Keep the repo private unless Kris says otherwise.

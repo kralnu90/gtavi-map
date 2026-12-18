@@ -1,0 +1,1032 @@
+[
+{
+"id": "wr-intro",
+"deck": "wrestling",
+"kind": "info",
+"title": "How fighting works",
+"spoiler": 0,
+"checked": "2026-12-18",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"confidence": "verified",
+"front": "Lock on, grab, then pick the move with position + stick.",
+"back": "• Holster (L1 / LB), lock on (L2 / LT).\n• Grab with R2 / RT. Where you stand (front, side, behind) changes the move.\n• Square / X with a stick direction picks the wrestling move.\n• Soften strong opponents with hits first or they break free.\n• Release Square / X before moving the stick, or you'll go into a choke.\n• All moves are available from the start (no unlocks), per GameDaily via stealthygaming.\n• Arm-break and single-leg takedown: no source we checked lists them, so they are not in this deck."
+},
+{
+"id": "wr-lock-on",
+"deck": "wrestling",
+"title": "Lock on",
+"category": "Foundation",
+"character": "Both",
+"position": "Any",
+"prerequisites": "Holster your weapon first for fists (tap L1 / LB).",
+"ps5Steps": [
+"Hold L2"
+],
+"xboxSteps": [
+"Hold LT"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Locks onto and strafes around one opponent.",
+"lethal": null,
+"failureNotes": "Weapon still out: you'll aim instead.",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-punch",
+"deck": "wrestling",
+"title": "Punch / kick",
+"category": "Foundation",
+"character": "Both",
+"position": "Close",
+"prerequisites": "Locked on, weapon holstered.",
+"ps5Steps": [
+"Press Square"
+],
+"xboxSteps": [
+"Press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Light strike; punch or kick depends on distance.",
+"lethal": null,
+"failureNotes": "Too far away: you swing at air.",
+"confidence": "verified",
+"sources": [
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-heavy",
+"deck": "wrestling",
+"title": "Heavy attack",
+"category": "Foundation",
+"character": "Both",
+"position": "Close",
+"prerequisites": "Locked on.",
+"ps5Steps": [
+"Hold Square"
+],
+"xboxSteps": [
+"Hold X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Slower, harder hit.",
+"lethal": null,
+"failureNotes": "Opponent hits you during the wind-up — use it after a dodge.",
+"confidence": "verified",
+"sources": [
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-block",
+"deck": "wrestling",
+"title": "Block",
+"category": "Foundation",
+"character": "Both",
+"position": "Facing attacker",
+"prerequisites": "",
+"ps5Steps": [
+"Hold Cross"
+],
+"xboxSteps": [
+"Hold A"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Guards against incoming hits.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-counter",
+"deck": "wrestling",
+"title": "Dodge and counter",
+"category": "Foundation",
+"character": "Both",
+"position": "Facing attacker",
+"prerequisites": "Wait for them to swing.",
+"ps5Steps": [
+"Tap Cross just before their hit lands",
+"Press Square straight away"
+],
+"xboxSteps": [
+"Tap A just before their hit lands",
+"Press X straight away"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": "Tap, don't hold, right before impact.",
+"effect": "Dodges, then strikes back.",
+"lethal": null,
+"failureNotes": "Pressing too early just blocks.",
+"confidence": "verified",
+"sources": [
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-grab",
+"deck": "wrestling",
+"title": "Grapple / grab",
+"category": "Foundation",
+"character": "Both",
+"position": "Close, front/side/behind",
+"prerequisites": "Soften tough opponents with a few hits so they don't break free.",
+"ps5Steps": [
+"Hold R2 near them"
+],
+"xboxSteps": [
+"Hold RT near them"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Grabs the opponent. Most wrestling moves start here; your position (front/behind) changes what you get.",
+"lethal": null,
+"failureNotes": "Strong opponents break out — hit them first.",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-grab-hit",
+"deck": "wrestling",
+"title": "Hit while grappling",
+"category": "Foundation",
+"character": "Both",
+"position": "While grabbing",
+"prerequisites": "Holding R2 / RT.",
+"ps5Steps": [
+"Keep holding R2",
+"Press Square"
+],
+"xboxSteps": [
+"Keep holding RT",
+"Press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Strike from the grab. Holding Square / X gives a hold instead.",
+"lethal": null,
+"failureNotes": "Holding instead of tapping goes into a hold/choke.",
+"confidence": "verified",
+"sources": [
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-throw",
+"deck": "wrestling",
+"title": "Throw",
+"category": "Foundation",
+"character": "Both",
+"position": "Any, while grabbing",
+"prerequisites": "Grab first.",
+"ps5Steps": [
+"Hold R2 to grab",
+"Push Left Stick where you want them to go",
+"Press R2 again"
+],
+"xboxSteps": [
+"Hold RT to grab",
+"Push Left Stick where you want them to go",
+"Press RT again"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Throws them — works into walls, railings, cars and water.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-stealth",
+"deck": "wrestling",
+"title": "Stealth takedown",
+"category": "Foundation",
+"character": "Both",
+"position": "Behind, unseen",
+"prerequisites": "Crouch (Circle / B) to sneak up. A whistle can lure a guard over.",
+"ps5Steps": [
+"Sneak up behind",
+"Hold R2 to grab",
+"Tap Square repeatedly"
+],
+"xboxSteps": [
+"Sneak up behind",
+"Hold RT to grab",
+"Tap X repeatedly"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Quiet takedown.",
+"lethal": "Guides disagree: one says it knocks out, another warns it isn't guaranteed non-lethal. Yellow hit marker = down but alive.",
+"failureNotes": "Seen first: they turn and fight.",
+"confidence": "verified",
+"sources": [
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-holster",
+"deck": "wrestling",
+"title": "Holster before fighting",
+"category": "Foundation",
+"character": "Both",
+"position": "Any",
+"prerequisites": "",
+"ps5Steps": [
+"Tap L1"
+],
+"xboxSteps": [
+"Tap LB"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Puts your weapon away so Square / X fights with fists. With a gun out, Square / X pistol-whips at close range.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-schemes",
+"deck": "wrestling",
+"title": "Default vs Classic controls",
+"category": "Foundation",
+"character": "Both",
+"position": "—",
+"prerequisites": "",
+"ps5Steps": [
+"Default: Square = melee"
+],
+"xboxSteps": [
+"Default: X = melee"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Every input in this deck is Default. On Classic, Circle / B replaces Square / X for melee and grapple attacks.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-spear",
+"deck": "wrestling",
+"title": "Spear (running tackle)",
+"category": "Move",
+"character": "Both",
+"position": "Running at them, front",
+"prerequisites": "A few steps of distance.",
+"ps5Steps": [
+"Sprint at them (click L3)",
+"Press Square as you reach them (one guide: hold it)"
+],
+"xboxSteps": [
+"Sprint at them (click LS)",
+"Press X as you reach them (one guide: hold it)"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Full-speed tackle to the ground.",
+"lethal": null,
+"failureNotes": "Starting too close: no run-up.",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": "Spear, Clothesline and Running Knee share the same sprint + Square / X input in the sources; which one comes out seems to depend on context/character. Not explained by any source.",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-dropkick",
+"deck": "wrestling",
+"title": "Running dropkick",
+"category": "Move",
+"character": "Jason",
+"position": "Running at them, front",
+"prerequisites": "Medium range.",
+"ps5Steps": [
+"Sprint (L3)",
+"Press Square as you reach them"
+],
+"xboxSteps": [
+"Sprint (LS)",
+"Press X as you reach them"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Two-footed dropkick.",
+"lethal": null,
+"failureNotes": "As Lucia you get her spinning kick instead.",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-flying-kick",
+"deck": "wrestling",
+"title": "Flying / spinning kick (and super kick)",
+"category": "Move",
+"character": "Lucia",
+"position": "Running at them, front",
+"prerequisites": "",
+"ps5Steps": [
+"Sprint (L3)",
+"Press Square (hold Square for a super kick)"
+],
+"xboxSteps": [
+"Sprint (LS)",
+"Press X (hold X for a super kick)"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Lucia's spinning kick; holding gives a super kick.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": "Super kick (hold) comes from Beebom only.",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-clothesline",
+"deck": "wrestling",
+"title": "Clothesline",
+"category": "Move",
+"character": "Both",
+"position": "Running at them, front",
+"prerequisites": "A few steps of distance.",
+"ps5Steps": [
+"Sprint (L3)",
+"Press Square just before you reach them"
+],
+"xboxSteps": [
+"Sprint (LS)",
+"Press X just before you reach them"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Running arm strike that knocks them down.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": "Same input as Spear; sources don't say how to choose one over the other.",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-knee",
+"deck": "wrestling",
+"title": "Running knee",
+"category": "Move",
+"character": "Both (better with Lucia)",
+"position": "Running at them, front",
+"prerequisites": "",
+"ps5Steps": [
+"Sprint (L3)",
+"Press Square at striking distance"
+],
+"xboxSteps": [
+"Sprint (LS)",
+"Press X at striking distance"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Flying knee knockdown.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": "Same input as Spear/Clothesline.",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-shove",
+"deck": "wrestling",
+"title": "Shove",
+"category": "Move",
+"character": "Both",
+"position": "Front, grabbing",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2",
+"Push Left Stick forward",
+"Press Square"
+],
+"xboxSteps": [
+"Hold RT",
+"Push Left Stick forward",
+"Press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Pushes them away.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-headlock",
+"deck": "wrestling",
+"title": "Headlock",
+"category": "Move",
+"character": "Both",
+"position": "Front or side, grabbing",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2",
+"Hold Square"
+],
+"xboxSteps": [
+"Hold RT",
+"Hold X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Locks them in a headlock; leads to follow-ups and throws.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-guillotine",
+"deck": "wrestling",
+"title": "Guillotine choke",
+"category": "Move",
+"character": "Both (Lucia may do a triangle choke)",
+"position": "Front, grabbing",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2",
+"Hold or tap Square — don't touch the stick"
+],
+"xboxSteps": [
+"Hold RT",
+"Hold or tap X — don't touch the stick"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Standing front choke.",
+"lethal": null,
+"failureNotes": "Pulling the stick turns it into a slam instead.",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-sleeper",
+"deck": "wrestling",
+"title": "Sleeper hold / chokehold",
+"category": "Move",
+"character": "Both",
+"position": "Behind, grabbing",
+"prerequisites": "Crouch to sneak up.",
+"ps5Steps": [
+"Hold R2 from behind",
+"Hold Square, then tap Square repeatedly"
+],
+"xboxSteps": [
+"Hold RT from behind",
+"Hold X, then tap X repeatedly"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Chokes them until they're out.",
+"lethal": "Described as a knockout.",
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-masterlock",
+"deck": "wrestling",
+"title": "Masterlock (full nelson)",
+"category": "Move",
+"character": "Both (easier as Jason)",
+"position": "Behind, grabbing",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2 from behind",
+"Hold or tap Square"
+],
+"xboxSteps": [
+"Hold RT from behind",
+"Hold or tap X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Full-nelson style arm lock.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-triangle",
+"deck": "wrestling",
+"title": "Flying triangle choke",
+"category": "Move",
+"character": "Lucia",
+"position": "Front, grabbing",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2 from the front",
+"Pull Left Stick straight down",
+"Tap Square, then keep tapping"
+],
+"xboxSteps": [
+"Hold RT from the front",
+"Pull Left Stick straight down",
+"Tap X, then keep tapping"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Lucia leaps into a triangle choke.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-body-slam",
+"deck": "wrestling",
+"title": "Body slam",
+"category": "Move",
+"character": "Both",
+"position": "Front or behind, grabbing",
+"prerequisites": "Weaken them if they resist grabs.",
+"ps5Steps": [
+"Hold R2",
+"Hold Square",
+"Release Square",
+"Pull Left Stick back",
+"Press Square"
+],
+"xboxSteps": [
+"Hold RT",
+"Hold X",
+"Release X",
+"Pull Left Stick back",
+"Press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": "Brief hold, then release before moving the stick.",
+"effect": "Lifts and slams them.",
+"lethal": null,
+"failureNotes": "Changing the stick while still holding Square / X turns it into a choke — release first.",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-german-suplex",
+"deck": "wrestling",
+"title": "German suplex",
+"category": "Move",
+"character": "Jason",
+"position": "Directly behind, grabbing",
+"prerequisites": "Weapon holstered; lock on with L2 / LT.",
+"ps5Steps": [
+"Hold L2 to lock on",
+"Get directly behind them",
+"Hold R2 to grab",
+"Briefly hold Square, then release",
+"Pull Left Stick back and press Square"
+],
+"xboxSteps": [
+"Hold LT to lock on",
+"Get directly behind them",
+"Hold RT to grab",
+"Briefly hold X, then release",
+"Pull Left Stick back and press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": "Brief hold, release, then stick + press.",
+"effect": "Rear suplex.",
+"lethal": null,
+"failureNotes": "Not directly behind: you get a body slam or choke instead.",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com",
+"gtadojo.com"
+],
+"disagreement": "Cultured Vultures (via stealthygaming) says: push stick down-left and hold Square / X.",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-aa",
+"deck": "wrestling",
+"title": "Attitude Adjustment",
+"category": "Move",
+"character": "Jason",
+"position": "Front or side, grabbing",
+"prerequisites": "Weaken them first.",
+"ps5Steps": [
+"Hold R2",
+"Hold Square (fireman's carry)",
+"Release Square",
+"Tilt Left Stick",
+"Press Square"
+],
+"xboxSteps": [
+"Hold RT",
+"Hold X (fireman's carry)",
+"Release X",
+"Tilt Left Stick",
+"Press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Shoulder carry into a slam.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": "Stick direction is not specified by any source — try each direction.",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-rock-bottom",
+"deck": "wrestling",
+"title": "Rock Bottom",
+"category": "Move",
+"character": "Jason (counter version)",
+"position": "Front",
+"prerequisites": "",
+"ps5Steps": [
+"Grab method: hold R2, tilt Left Stick, press Square",
+"Counter method: when a heavy punch prompt appears, dodge with Cross then press Square"
+],
+"xboxSteps": [
+"Grab method: hold RT, tilt Left Stick, press X",
+"Counter method: when a heavy punch prompt appears, dodge with A then press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Lift and slam onto their back.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "disputed",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": "Two different methods reported: Beebom (grab + stick, direction unspecified) and Game Rant via stealthygaming (counter, Jason-only).",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-spinebuster",
+"deck": "wrestling",
+"title": "Spinebuster",
+"category": "Move",
+"character": "Both",
+"position": "Front, grabbing",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2",
+"Press Square + a Left Stick direction (unconfirmed which)"
+],
+"xboxSteps": [
+"Hold RT",
+"Press X + a Left Stick direction (unconfirmed which)"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Lifting slam.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": "No source gives the stick direction — experiment.",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-dvd",
+"deck": "wrestling",
+"title": "Death Valley Driver",
+"category": "Move",
+"character": "Both",
+"position": "Front, grabbing",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2",
+"Press Square + a Left Stick direction (unconfirmed which)"
+],
+"xboxSteps": [
+"Hold RT",
+"Press X + a Left Stick direction (unconfirmed which)"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Shoulder carry driver.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": "No source gives the stick direction — experiment.",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-sto",
+"deck": "wrestling",
+"title": "STO",
+"category": "Move",
+"character": "Both",
+"position": "Front, grabbing",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2",
+"Push Left Stick sideways",
+"Press Square"
+],
+"xboxSteps": [
+"Hold RT",
+"Push Left Stick sideways",
+"Press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Leg-sweep slam.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "verified",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-mat-return",
+"deck": "wrestling",
+"title": "Mat Return",
+"category": "Move",
+"character": "Both",
+"position": "Behind (waist lock)",
+"prerequisites": "",
+"ps5Steps": [
+"Hold R2 from behind",
+"Tilt Left Stick sideways or back",
+"Press Square"
+],
+"xboxSteps": [
+"Hold RT from behind",
+"Tilt Left Stick sideways or back",
+"Press X"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Lifts and returns them to the mat.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": "Exact direction unclear (sideways or back).",
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-flying-elbow",
+"deck": "wrestling",
+"title": "Flying elbow",
+"category": "Move",
+"character": "Both",
+"position": "Above a downed opponent",
+"prerequisites": "High ledge next to a downed enemy.",
+"ps5Steps": [
+"Jump from a high surface",
+"Press Square over them"
+],
+"xboxSteps": [
+"Jump from a high surface",
+"Press X over them"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Elbow drop from height.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-swanton",
+"deck": "wrestling",
+"title": "Swanton Bomb",
+"category": "Move",
+"character": "Both",
+"position": "Above a downed opponent",
+"prerequisites": "Climb something next to them.",
+"ps5Steps": [
+"Climb up",
+"Jump",
+"Press Square over the downed target"
+],
+"xboxSteps": [
+"Climb up",
+"Jump",
+"Press X over the downed target"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Diving back-splash.",
+"lethal": null,
+"failureNotes": "",
+"confidence": "reported",
+"sources": [
+"beebom.com",
+"stealthygaming.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+},
+{
+"id": "wr-slap",
+"deck": "wrestling",
+"title": "Slap",
+"category": "Move",
+"character": "Both",
+"position": "Close, not in a fight stance",
+"prerequisites": "Holster first (tap L1 / LB).",
+"ps5Steps": [
+"Walk up close",
+"Tap Square lightly once"
+],
+"xboxSteps": [
+"Walk up close",
+"Tap X lightly once"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Open-hand slap.",
+"lethal": null,
+"failureNotes": "In a fight stance you'll punch instead; spacing matters.",
+"confidence": "reported",
+"sources": [
+"gtadojo.com"
+],
+"disagreement": null,
+"checked": "2026-12-18",
+"spoiler": 0
+}
+]

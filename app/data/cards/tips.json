@@ -1,0 +1,475 @@
+[
+ {
+  "id": "tip-intro",
+  "deck": "tips",
+  "kind": "info",
+  "title": "About these tips",
+  "spoiler": 0,
+  "checked": "2026-12-18",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "confidence": "verified",
+  "front": "Practical tips for your first hours and beyond.",
+  "back": "Practical tips rewritten in our own words from two beginner guides (themselves built on GameSpot, Polygon, VGC, Push Square and others). “Verified” = both guides agree. “Reported” = only one says it. Story-adjacent tips are behind the spoiler setting."
+ },
+ {
+  "id": "tip-save-slots",
+  "deck": "tips",
+  "title": "Save by hand, once per chapter",
+  "category": "Saving",
+  "situation": "Starting a new chapter, or ending a play session.",
+  "todo": "Pause → Game → Save Game (not possible mid-mission). Keep one save at the start of every chapter plus a rolling one.",
+  "why": "There is no mission replay or chapter select, and the single autosave keeps overwriting itself. 15 manual slots are there for this.",
+  "watch": "Old safehouses and some conversations can't be revisited later without an older save.",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-post-prologue",
+  "deck": "tips",
+  "title": "Save right after the prologue",
+  "category": "Saving",
+  "situation": "You've just reached Jason's house for the first time.",
+  "todo": "Make a manual save there.",
+  "why": "The intro is long and can't be skipped, so a new playthrough can start from this save.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-cash-death",
+  "deck": "tips",
+  "title": "Cash in your pocket is lost when you're Wasted or Busted",
+  "category": "Money",
+  "situation": "You're carrying a lot of cash or loot bags.",
+  "todo": "Drop cash under the loose floorboards in Jason's bedroom whenever you pass. Sell loot bags at a fence soon after a job.",
+  "why": "Dying or being arrested wipes the cash you carry. Loot left in a car trunk can go if the car is impounded.",
+  "watch": "Trunks are only semi-safe.",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-bank",
+  "deck": "tips",
+  "title": "Open a bank account when the story gives you one",
+  "category": "Money",
+  "situation": "After the Chapter 1 story mission that unlocks the BuckMe app.",
+  "todo": "Deposit at ATMs and keep only pocket money on you.",
+  "why": "Banked money isn't lost on death.",
+  "watch": "",
+  "spoiler": 1,
+  "confidence": "reported",
+  "sources": [
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-ch1-money",
+  "deck": "tips",
+  "title": "Don't grind for money in Chapter 1",
+  "category": "Money",
+  "situation": "You're tempted to farm cash early.",
+  "todo": "Spend only on what you need now (a suppressor is a good buy). Save big plans for later chapters.",
+  "why": "Early story moments drain both characters' bank accounts and you can't stop it.",
+  "watch": "",
+  "spoiler": 1,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-early-money",
+  "deck": "tips",
+  "title": "Safe early money",
+  "category": "Money",
+  "situation": "You need cash without much risk.",
+  "todo": "Do Kenton's dive jobs (via Brian), side missions, and small store stick-ups. Bank the money afterwards.",
+  "why": "Dives and side missions pay steadily; stick-ups are easy but pay little.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-fences",
+  "deck": "tips",
+  "title": "Sell loot to the right fence",
+  "category": "Money",
+  "situation": "You've got jewellery, narcotics or marked bills.",
+  "todo": "Check which fence specialises in what you're carrying. Keep using the same fences.",
+  "why": "Each fence pays more for their speciality, and regulars offer pick-ups and better cuts.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-banks-later",
+  "deck": "tips",
+  "title": "Leave banks and loan stores alone until Chapter 3",
+  "category": "Crime",
+  "situation": "You spot a bank on the map early on.",
+  "todo": "Stick to stores. Come back once the story gives you a dye-pack jammer.",
+  "why": "Their cash carries dye packs until then.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-plan-robbery",
+  "deck": "tips",
+  "title": "Plan a robbery from the map icon",
+  "category": "Crime",
+  "situation": "Before walking into a store to rob it.",
+  "todo": "Check the icon's take and security level. Solo is fine for low security; invite your partner for medium/high. Look for back doors and use Focus to find the safe code.",
+  "why": "Safe codes are randomised, and the map tells you what you're up against.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-focus",
+  "deck": "tips",
+  "title": "Use Focus constantly",
+  "category": "Focus",
+  "situation": "Any time — combat, exploring, or looking for loot.",
+  "todo": "Click both sticks (L3+R3).",
+  "why": "In a gunfight it slows time. Outside combat it highlights enemies (red), interactables (yellow), cash (green), safe-code notes, tracks and valuables; doors show white if usable, red if alarmed.",
+  "watch": "Your Focus bar grows over time; Focus gains are permanent.",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-focus-home",
+  "deck": "tips",
+  "title": "Two free Focus boosts at Jason's house",
+  "category": "Focus",
+  "situation": "Early game, at home.",
+  "todo": "Feed the snake (once a day) and shoot hoops at the net below the house.",
+  "why": "Quick, repeatable Focus gains.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-stats",
+  "deck": "tips",
+  "title": "Train Health, Stamina and Focus",
+  "category": "Stats",
+  "situation": "Between missions.",
+  "todo": "Weights → Health. Running, cycling, kayaking → Stamina. Fishing, pool, calm activities → Focus.",
+  "why": "Health and Stamina need upkeep; Focus gains stay.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-buffs",
+  "deck": "tips",
+  "title": "Eat, sleep, shower for short boosts",
+  "category": "Stats",
+  "situation": "Before a big mission.",
+  "todo": "Sleep, eat and shower. Look for the icons: pink heart (health), blue lightning (stamina), purple eye (Focus).",
+  "why": "Boosts last for the session or until you die.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-gym",
+  "deck": "tips",
+  "title": "Gym technique",
+  "category": "Stats",
+  "situation": "Lifting weights.",
+  "todo": "Press both triggers in quickly, release slowly, finish the set before stamina runs out. When the fitness-app ring closes, stop and have a protein bar or shake.",
+  "why": "Locks in the gains; the workout window reopens about once per in-game day. Training together at a gym trains both characters.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-heat",
+  "deck": "tips",
+  "title": "Lose the police by changing what they know",
+  "category": "Police",
+  "situation": "You've got a wanted level.",
+  "todo": "Change outfit or drop the disguise, holster your gun, switch or repaint your car, destroy CCTV footage in stores, and split up from your partner.",
+  "why": "Police track evidence about you, not just your position. Clear it without being seen and they lose you.",
+  "watch": "Keep a spare outfit in the trunk.",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-stealing",
+  "deck": "tips",
+  "title": "Check a car's security before you steal it",
+  "category": "Cars",
+  "situation": "You like the look of a parked car.",
+  "todo": "Hold Up on the D-pad, open WAiNK and point at the car to see its security, value and registration cost.",
+  "why": "Alarms alert people; trackers block mods; advanced trackers call the police if the car is moved too far (driving fast stops the ping).",
+  "watch": "Keyless high-end cars need a Key Cloner, which unlocks in Chapter 3.",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-keep-car",
+  "deck": "tips",
+  "title": "Keep a stolen car",
+  "category": "Cars",
+  "situation": "You've stolen a car you want to keep.",
+  "todo": "Drive it to a Pay 'n' Spray and pay the registration. Call it back any time with the Scooter Bros app (for a fee).",
+  "why": "Registered cars are yours; cheaper cars cost less to register.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-rydeme",
+  "deck": "tips",
+  "title": "Fast travel with RydeMe",
+  "category": "Travel",
+  "situation": "You need to cross the map quickly.",
+  "todo": "Set a waypoint, book a ride in RydeMe, and pay the extra $100 to skip the trip. Buses and trains work too, or switch characters.",
+  "why": "There's no pick-a-spot teleport.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-switch",
+  "deck": "tips",
+  "title": "Switching opens after “Coffee Break”",
+  "category": "Characters",
+  "situation": "You want to play as Lucia.",
+  "todo": "Keep going with the story; free switching opens in Chapter 2 after the mission Coffee Break.",
+  "why": "Chapter 1 is mostly Jason. Many missions still need a specific character.",
+  "watch": "",
+  "spoiler": 1,
+  "confidence": "reported",
+  "sources": [
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-missables",
+  "deck": "tips",
+  "title": "Do these before Chapter 1 ends",
+  "category": "Missables",
+  "situation": "Late in Chapter 1.",
+  "todo": "Do Lucia's balcony meditation at Jason's house and Shirley's two errands (rum, and stealing the scooter).",
+  "why": "Shirley's errands vanish once you start the mission Tourist Trap; neither can be done later.",
+  "watch": "",
+  "spoiler": 1,
+  "confidence": "reported",
+  "sources": [
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-keys",
+  "deck": "tips",
+  "title": "Clear Key Lento before you leave",
+  "category": "Missables",
+  "situation": "You're still around the Keys.",
+  "todo": "Take any Key Lento side activity that pops up (diving, fishing, Shirley's jobs) before the story moves you on.",
+  "why": "The drive back later is long. (GameSpot says do everything; Polygon says push the story — this is the middle ground.)",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-suppressor",
+  "deck": "tips",
+  "title": "Buy a suppressor early",
+  "category": "Combat",
+  "situation": "Your first visit to Ammu-Nation.",
+  "todo": "Buy a suppressor (and a red-dot sight when you can).",
+  "why": "Police respond to gunfire reports and enemies react to every shot. With a sight, clicking the right stick snaps to first person.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-non-lethal",
+  "deck": "tips",
+  "title": "Wound instead of kill",
+  "category": "Combat",
+  "situation": "You want to keep your criminal profile clean.",
+  "todo": "Aim for limbs and joints (yellow hit marker = injured), knock people out, pop tyres to stop chases.",
+  "why": "Each character's profile follows how often you kill, and the most extreme level, Irredeemable, is permanent.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "verified",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips",
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-accessible",
+  "deck": "tips",
+  "title": "Stuck on a fight or chase?",
+  "category": "Comfort",
+  "situation": "A mission is too hard.",
+  "todo": "Settings → Gameplay → Accessible Combat and/or Reduced Vehicle Damage.",
+  "why": "There's only one difficulty, so these are the easy-mode switches.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-cheats-save",
+  "deck": "tips",
+  "title": "Keep cheats away from your main save",
+  "category": "Comfort",
+  "situation": "You want to try cheats.",
+  "todo": "Make a separate save first.",
+  "why": "Cheats disable trophies.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-phone",
+  "deck": "tips",
+  "title": "Read magazines and check phone reminders",
+  "category": "World",
+  "situation": "You're not sure what to do next.",
+  "todo": "Flip fully through magazines and flyers. Check phone reminders (Up on D-pad).",
+  "why": "They can unlock contacts, fishing spots and whole side-mission chains.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-update",
+  "deck": "tips",
+  "title": "Mission won't appear? Update first",
+  "category": "World",
+  "situation": "A marker, call or weather change never happens.",
+  "todo": "Check your console's download queue for a title update before assuming you missed something.",
+  "why": "Updates on 23 Nov, 30 Nov and 8 Dec 2026 fixed progress blockers and autosave problems.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "neonquestlog.com/gta-6/beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "tip-time",
+  "deck": "tips",
+  "title": "Skip time by sleeping",
+  "category": "World",
+  "situation": "An activity needs day or night.",
+  "todo": "Sleep at Jason's house. The phone shows the time.",
+  "why": "Some activities depend on time of day.",
+  "watch": "",
+  "spoiler": 0,
+  "confidence": "reported",
+  "sources": [
+   "gta6soft.com/guides/gta-6-beginner-tips"
+  ],
+  "checked": "2026-12-18"
+ }
+]
