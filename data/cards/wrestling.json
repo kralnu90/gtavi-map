@@ -338,6 +338,70 @@
 "spoiler": 0
 },
 {
+"id": "wr-single-leg",
+"deck": "wrestling",
+"title": "Single-leg takedown",
+"category": "Move",
+"character": "Lucia (one source); other source doesn't say",
+"position": "Front grapple",
+"prerequisites": "Grab from the front. Stick direction is camera-relative: down-left with the camera behind you.",
+"ps5Steps": [
+"Hold R2 to grab",
+"Push Left Stick down-left",
+"Hold Square (don't tap)"
+],
+"xboxSteps": [
+"Hold RT to grab",
+"Push Left Stick down-left",
+"Hold X (don't tap)"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Drops for one leg and takes the opponent to the ground.",
+"lethal": null,
+"failureNotes": "Tapping instead of holding gives a strike. Search results also say heavy or healthy opponents may get a hip toss instead.",
+"confidence": "verified",
+"sources": [
+"outputlag.com",
+"khelnow.com"
+],
+"disagreement": "Both sources agree on the input. Only outputlag says it's Lucia's move; khelnow doesn't name a character.",
+"checked": "2026-12-19",
+"spoiler": 0
+},
+{
+"id": "wr-arm-break",
+"deck": "wrestling",
+"title": "Arm break (ground and standing)",
+"category": "Move",
+"character": "Lucia (one source); other source doesn't say",
+"position": "Front grapple",
+"prerequisites": "Grab from the front. \"Stick back\" = pull the Left Stick toward you (down).",
+"ps5Steps": [
+"Ground (outputlag): hold R2, stick back + Square to take them down, then stick back + Square again to break the arm",
+"Standing (outputlag): hold R2, stick down-left + Square, then stick back + Square",
+"khelnow instead: hold R2, flick stick down + R2 twice (shoulder), or down-left + R2 then down + R2 (twist)"
+],
+"xboxSteps": [
+"Ground (outputlag): hold RT, stick back + X to take them down, then stick back + X again to break the arm",
+"Standing (outputlag): hold RT, stick down-left + X, then stick back + X",
+"khelnow instead: hold RT, flick stick down + RT twice (shoulder), or down-left + RT then down + RT (twist)"
+],
+"classicNotes": "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears.",
+"timing": null,
+"effect": "Takes the opponent's arm out of the fight.",
+"lethal": "Not stated by either source.",
+"failureNotes": "After the first input you can mash Square / X for ground punches instead.",
+"confidence": "disputed",
+"sources": [
+"outputlag.com",
+"khelnow.com"
+],
+"disagreement": "Sources disagree on the button (Square/X vs R2/RT) and on whether there are separate shoulder/twist versions. Try outputlag's Square/X version first; it says it checked in-game help text.",
+"checked": "2026-12-19",
+"spoiler": 0
+},
+{
 "id": "wr-spear",
 "deck": "wrestling",
 "title": "Spear (running tackle)",
