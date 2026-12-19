@@ -22,7 +22,7 @@ Your progress is stored on the phone (browser storage). Export a backup now and 
 
 ### Hosting
 
-GitHub Pages, free for this public repo. The workflow in `.github/workflows/pages.yml` publishes the `app/` folder on every push to `main`. Nothing here costs money.
+GitHub Pages, free for this public repo, served from the `gh-pages` branch. The workflow in `.github/workflows/pages.yml` copies the `app/` folder to `gh-pages` on every push to `main` that changes `app/`, and GitHub then republishes the site. Nothing here costs money.
 
 ## Project layout
 
