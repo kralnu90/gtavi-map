@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 — 19 Dec 2026
+- Speed fix (reported by Kris: slow, especially offline). The service worker looked up every tile and app file with `caches.match(..., { ignoreSearch: true })`, which makes Chrome scan every entry of every cache (≈13,700 tiles with two packs) instead of using its index. Tiles now use an exact lookup; app files are looked up in the small app cache only.
+- Measured offline on an emulated Pixel 7 at 4× CPU slowdown with Compact + Detailed packs: tile median 327 ms → 4.7 ms (p95 7 s → 43 ms); startup 9.6 s → 3.2 s; jumping around the map 5–9 s → 1.2–2 s.
+- Offline, missing tiles are skipped immediately; online, a tile request gives up after 6 s on "connected but no internet" Wi-Fi.
+
 ## 0.1.2 — 19 Dec 2026
 - Listed in the Apps section of the Kralnu Games hub (kralnugames.com/apps/), at Kris's request.
 - Settings: Install button (only when the phone can install it); What's New: "Get latest version" (refreshes the app files only, never the offline map packs or saved progress).

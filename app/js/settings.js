@@ -7,6 +7,11 @@ import { installPrompt, isInstalled, promptInstall, getLatest } from "./main.js"
 import { packIndex, installed, download, stop, remove, storageInfo, requestPersist, mb, isRunning, updatesAvailable } from "./offline.js";
 
 export const CHANGES = [
+  { v: "0.1.3", date: "19 Dec 2026", items: [
+    "Much faster map, especially offline: map squares now load from your downloaded packs in a few milliseconds instead of a third of a second each.",
+    "The app itself starts faster too.",
+    "With no signal, missing map squares are skipped straight away instead of waiting.",
+  ]},
   { v: "0.1.2", date: "19 Dec 2026", items: [
     "Now listed in the Apps section of kralnugames.com.",
     "New Install button in Settings (shows only when your phone can install it).",
