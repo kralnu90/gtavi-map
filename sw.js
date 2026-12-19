@@ -1,6 +1,6 @@
 // Service worker: app shell + data precached at install (so it all works offline once
 // installed); map tiles come from the separately downloaded pack caches (pack-*).
-const VER = "0.1.2";
+const VER = "0.1.3";
 const SHELL = "shell-" + VER;
 const FILES = [
 "./",
@@ -53,6 +53,16 @@ self.addEventListener("activate", (e) => {
 });
 self.addEventListener("message", (e) => { if (e.data === "skipWaiting") self.skipWaiting(); });
 
+// Speed note: never use caches.match(..., { ignoreSearch: true }) across all caches. With it,
+// Chrome scans every entry in every cache instead of using its index, and the map packs hold
+// ~7,000-22,000 tiles: about 40 ms per lookup on a desktop (0.2 ms exact), far worse on a phone.
+// Pack tiles are stored under their plain path, so an exact match finds them.
+let shellCache = null;
+const shell = () => (shellCache ||= caches.open(SHELL));
+const shellMatch = async (req) => (await (await shell()).match(req, { ignoreSearch: true })) || caches.match(req);
+// Don't hang on "connected but no internet" Wi-Fi: give up on a missing tile after 6 s.
+const fetchT = (req, ms = 6000) => { const c = new AbortController(); const t = setTimeout(() => c.abort(), ms); return fetch(req, { signal: c.signal }).finally(() => clearTimeout(t)); };
+
 const EMPTY_PBF = () => new Response(new Uint8Array(0), { status: 200, headers: { "content-type": "application/x-protobuf" } });
 
 self.addEventListener("fetch", (e) => {
@@ -65,10 +75,11 @@ self.addEventListener("fetch", (e) => {
   if (url.searchParams.has("v")) return;
   if (path.includes("/tiles/")) {
     e.respondWith((async () => {
-      const hit = await caches.match(req, { ignoreSearch: true });
+      const hit = await caches.match(url.origin + path); // exact, indexed lookup
       if (hit) return hit;
       const vec = path.includes("/tiles/bld/"); // building tiles only exist where there are buildings
-      try { const r = await fetch(req); return !r.ok && vec ? EMPTY_PBF() : r; }
+      if (!navigator.onLine) return vec ? EMPTY_PBF() : new Response("", { status: 404, statusText: "offline, tile not in pack" });
+      try { const r = await fetchT(req); return !r.ok && vec ? EMPTY_PBF() : r; }
       catch { return vec ? EMPTY_PBF() : new Response("", { status: 404, statusText: "offline, tile not in pack" }); }
     })());
     return;
@@ -78,12 +89,12 @@ self.addEventListener("fetch", (e) => {
     return;
   }
   if (path.includes("/data/packs/")) { // network-first so update checks see new versions
-    e.respondWith(fetch(req).catch(() => caches.match(req, { ignoreSearch: true }).then((r) => r || new Response("{}", { headers: { "content-type": "application/json" } }))));
+    e.respondWith(fetch(req).catch(() => shellMatch(req).then((r) => r || new Response("{}", { headers: { "content-type": "application/json" } }))));
     return;
   }
   if (req.mode === "navigate") {
-    e.respondWith(caches.match("index.html").then((r) => r || fetch(req)).catch(() => fetch(req)));
+    e.respondWith(shell().then((c) => c.match("index.html")).then((r) => r || fetch(req)).catch(() => fetch(req)));
     return;
   }
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then((r) => r || fetch(req)));
+  e.respondWith(shellMatch(req).then((r) => r || fetch(req)));
 });
