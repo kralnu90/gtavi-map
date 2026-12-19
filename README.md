@@ -10,7 +10,9 @@ A personal, offline-first companion map for GTA VI's Leonida, built as an instal
 
 ## Install on an Android phone
 
-**Live app:** https://kralnu90.github.io/gtavi-map/
+**Live app:** https://kralnugames.com/gtavi-map/
+
+(GitHub Pages publishes it at kralnu90.github.io/gtavi-map/, which redirects there because the account's main GitHub site uses the kralnugames.com domain.)
 
 1. Open that address in **Chrome** on the phone.
 2. Chrome menu (⋮) → **Add to Home screen** → **Install**.

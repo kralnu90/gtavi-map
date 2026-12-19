@@ -1,5 +1,5 @@
 const { chromium, devices } = require('playwright');
-const OUT = process.argv[2]; const URL = 'http://127.0.0.1:8765/';
+const OUT = process.argv[2]; const URL = process.argv[3] || 'http://127.0.0.1:8765/';
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 const results = [];
 const ok = (name, pass, info = '') => { results.push([pass ? 'PASS' : 'FAIL', name, info]); console.log(pass ? 'PASS' : 'FAIL', name, info); };

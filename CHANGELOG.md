@@ -6,7 +6,7 @@
 - Disputed cheats carry a red label on both sides of the card.
 - Marker size setting now runs 70%–200%.
 - Wrestling deck: added Single-leg takedown (verified) and Arm break (disputed: sources give different buttons). 35 moves.
-- Hosted on GitHub Pages: https://kralnu90.github.io/gtavi-map/
+- Hosted on GitHub Pages: https://kralnugames.com/gtavi-map/ (kralnu90.github.io/gtavi-map/ redirects there).
 
 ## 0.1.0 — 18 Dec 2026
 - First build. Offline Leonida map with 10,175 community-reported markers in 65 categories.

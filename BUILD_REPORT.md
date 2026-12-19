@@ -1,143 +1,96 @@
-# Build report: Kris's Leonida Map v0.1.0
+# Build report: Kris's Leonida Map v0.1.1
 
-*Report written 19 Dec 2026. Data built and checked 18 Dec 2026.*
+*19 Dec 2026. Replaces the v0.1.0 report.*
 
-**Status:** the app is built and committed to `kralnu90/gtavi-map` locally only. It has **not been pushed**, because the GitHub repo is **public** and the brief says to keep it private. It isn't installed on a phone yet either: Chrome needs an HTTPS address to install it, and choosing a host is Kris's call.
+## At a glance
+
+| | |
+|---|---|
+| **Live URL** | **https://kralnugames.com/gtavi-map/** (see the decision below) |
+| GitHub Pages address | https://kralnu90.github.io/gtavi-map/, which redirects to the URL above |
+| Repo | https://github.com/kralnu90/gtavi-map (public, as Kris decided) |
+| Pushed commits | v0.1.1 build `f3f43ce`; wrestling update and app files now live `e6d8a58`; docs and report: see the latest commit on `main` |
+| Deployment method | GitHub Actions workflow (`.github/workflows/pages.yml`) copies `app/` to the `gh-pages` branch on every push to `main`. GitHub Pages serves that branch. |
+| Live tests | **94 / 94 pass against the live site** (offline 36, acceptance 47, Day pack 11) |
+| Installed on Kris's phone? | **Not yet.** Kris needs to open the URL and install it. |
 
 ---
 
-## 1. Version
+## ⚠️ Decision needed: the app is actually served from kralnugames.com
 
-App **v0.1.0**, data dated **18 Dec 2026**.
+The `kralnu90` account's main GitHub site (`kralnu90.github.io`) uses the custom domain **kralnugames.com**. GitHub applies that domain to every project site on the account, so `kralnu90.github.io/gtavi-map/` permanently redirects to **`kralnugames.com/gtavi-map/`**. A single repo can't opt out.
 
-## 2. How to install
+- The app is **not linked** from the Kralnu Games hub, and `noindex` stops search engines listing it. But it does live under the kralnugames.com domain, which the original brief said to avoid without Kris's say-so.
+- **Options:**
+  1. **Keep it** at kralnugames.com/gtavi-map/. Nothing more to do. Recommended, since it's free, working and unlisted.
+  2. **Move it** to a free host with its own address (Cloudflare Pages → `*.pages.dev`, or Netlify → `*.netlify.app`). This needs a free account, which Kris would have to sign into.
+  3. **Take it down:** Kris turns Pages off in the repo's Settings → Pages, or asks me to delete the `gh-pages` branch.
 
-The app is the `app/` folder of plain web files.
+---
 
-1. Host it somewhere with HTTPS.
-2. Open the address in **Chrome** on the phone → ⋮ → **Add to Home screen** → **Install**.
-3. Open the app → **Settings → Offline map pack** → download **Night Compact**, then **Night Detailed** (on Wi-Fi).
-4. Test it: turn on airplane mode, close the app fully, reopen it and zoom around.
+## 1. Public-repo safety check: passed
 
-Full steps are in `README.md`.
+| Check | Result |
+|---|---|
+| Passwords, tokens, API keys, private keys (all files and full git history) | None found |
+| Personal email addresses | None. Commits use `noreply@anthropic.com`. Kris's email isn't anywhere in the repo. |
+| Family names or other personal details | None. Only Kris's first name, as intended. |
+| Local file paths (`/home`, `/tmp`, `/root`) | None in code or docs (only `/tmp/out` as an example in the test README) |
+| `.gitignore` | Covers `.env*`, keys/certificates, `.claude/`, `.vscode/`, build/output folders, `node_modules`, Python caches |
+| Rockstar screenshots, logos, fonts, key art | None. Assets are Open GTA 6 Map tiles (CC BY 4.0), our own building tiles, Open Sans glyphs (Apache 2.0) and our own drawn icons. |
+| Open GTA 6 Map and GTADB attribution, licence links, change notes | Shown in the map corner and in Settings → About; also in DATA_SOURCES.md and NOTES.md |
+| Unofficial fan-project disclaimer | In the app (About), README and NOTES.md |
+| Credits wording | "Ideas, design and testing by Kris. Built with Claude, an AI by Anthropic. Produced with Muse, an AI by Meta." No Gemini credit, because Gemini didn't contribute. |
 
-**Free hosting options:**
+## 2. Live offline-pack test: passed
 
-- **Cloudflare Pages** or **Netlify:** free tiers that can deploy from a private repo.
-- **GitHub Pages:** free only for a *public* repo; using it with a private repo needs a paid plan.
+Run in headless Chromium on an emulated Pixel 7 against **https://kralnugames.com/gtavi-map/**:
 
-Nothing set up so far costs money.
+- **Night Compact** (29.6 MB, 7,009 files) downloaded from GitHub Pages in **137 s**. **Night Detailed** (39.8 MB, 6,720 files) took **138 s**. Zero failed files.
+- **Airplane mode:** network off → reload → the app boots and the Offline badge shows. Zoomed to all of Leonida, Vice City, the Keys, the north and the Grassrivers: every map tile was served from the saved pack with no failures. Marker cards, building cards, flash cards, Goodies and saved progress all worked.
+- **Day pack** (82.5 MB) downloaded live in **180 s**. Day style worked fully offline in the same five areas.
+- **Install check:** Chrome reports **no installability errors**. The manifest loads, and the service-worker scope is `/gtavi-map/`. All paths are relative and work under the subpath.
+- **Acceptance tests** 2–11, 14 and 15 also pass on the live site.
+- Speeds above were measured through this cloud session's network. A phone on home Wi-Fi may be faster or slower.
 
-## 3. Map pack size and how to download it
+## 3. Building confidence: now visible on the map
 
-In the app, go to **Settings → Offline map pack**.
-
-| Pack | Size | Files |
+| Status | Count | Look |
 |---|---|---|
-| Night Compact | 29.6 MB | 7,009 |
-| Night Detailed (recommended, needs Compact) | 39.8 MB | 6,720 |
-| Day style (optional) | 82.5 MB | 8,998 |
-
-- Recommended: Compact + Detailed = **69.4 MB**.
-- The app itself and its data (about 9 MB) are saved automatically on first visit.
-- Size is shown before you download, with progress and pause/resume. Each pack shows its date and version. You can delete a pack, and updates download only changed files.
-- All of this is far below the 1.5 GB limit where the brief said to stop and ask.
-
-## 4. Counts
-
-**Markers:** 10,175 in 65 categories. 2,340 count towards 100%, and the Goodies preset turns on 43 categories.
-
-**Buildings:** 9,350 traced.
-
-| Status | Count | Shown as |
-|---|---|---|
-| Enterable: confirmed (2+ sources) | 347 | Red |
-| Enterable: reported (1 source) | 2,632 | Red |
+| Enterable: confirmed (2+ sources) | 347 | **Dark red**, thick solid outline, ★ up close |
+| Enterable: reported (1 source) | 2,632 | **Light red**, thin outline, ⇥ up close |
 | Possibly enterable (only a shop pin inside) | 53 | Grey, dashed outline |
 | Closed | 3,752 | Blue |
-| Unknown | 2,566 | Hatched blue-grey |
+| Unknown | 2,566 | Hatched blue-grey, ? up close |
 
-**Cards** (each deck also has an intro card):
+The legend and building cards name each status ("Enterable — confirmed ★" / "Enterable — reported"). Symbols mean it doesn't depend on colour alone.
 
-| Deck | Cards |
-|---|---|
-| Random Events | 19 |
-| Tips and Tricks | 28 |
-| Cheat Codes | 62 |
-| Wrestling Moves | 33 |
+## 4. Report gaps closed
 
-## 5. Sources
+- **Feature checklist:** see **FEATURE_CHECKLIST.md**: every brief feature marked Done, Partial or Missing. Summary:
+  - **Done:** custom markers, lists, favourites, notes, Nearest goodies, Next nearby, 100% section, backup/restore, settings, Garage.
+  - **Partial:**
+    - Route planner: straight-line only, because there's no licensed road network.
+    - Transit stations: they're markers in the Transport category, with no separate toggle.
+    - Building types: most footprints are unnamed.
+    - "How to get in" details: mostly unknown in the open data.
+  - **Missing:** sunset style, route shields, terrain, 3D/traffic (optional extras), district filter on cards, optional screenshot pack (rights unclear).
+- **Wrestling:** re-checked, and both moves are now in (35 moves).
+  - **Single-leg takedown: verified.** outputlag.com and khelnow.com agree: grab, stick down-left, *hold* Square/X. Only outputlag says it's Lucia's move.
+  - **Arm break: disputed.** outputlag says Square/X flicks (ground and standing versions). khelnow says R2/RT flicks (shoulder and twist versions). The card shows both and says which to try first.
+  - sportskeeda, gamerant and mobalytics refused automated reading, so they weren't used.
+- **Super Jump:** labelled **"Disputed — may not exist"** in red on both faces of the card (checked in the app). The four codes with disputed unlocks show "Unlock disputed".
+- **Day-pack airplane-mode test:** run and passed, both locally and live (above).
 
-- **Open GTA 6 Map (CC BY 4.0):** base map, markers and places.
-- **GTADB (CC BY 4.0):** building names and "enterable" tags.
-- **Flash cards:** facts cross-checked across several public guides and rewritten in our own words. Each card lists its sources.
-- Nothing came from GTA Factory/ViceMap, IGN, Map Genie, GTABase or PowerPyx, and no Rockstar images are included.
+## 5. Other changes in v0.1.1
 
-Two rights points are written up in `DATA_SOURCES.md`:
+- Marker size setting now runs 70%–200%, as the brief asks.
+- Installed copies get an "Update" prompt and keep their progress.
 
-- Open GTA 6 Map draws its own map tiles, but traces the shapes from Rockstar's printable map, as fan maps generally do.
-- GTADB's tiles look like captures of the in-game map, so we only measured their colours and didn't bundle any of them.
+## Remaining bugs and decisions
 
-## 6. Verified, reported or disputed
-
-- **Building colours:** mostly an automated reading of how dark each building looks on the in-game map, so a building marked from that alone is only "reported". As a check, 73% of the buildings the other sources call enterable read dark. **Nothing has been tested in-game.**
-- **Cheats:** 61 codes match exactly across five sources. 4 of those have disputed unlock conditions ($250,000, Unlimited Focus, Attack Force, Cycle Weather). **Super Jump** is disputed (only 2 of 6 sources list it).
-- **Wrestling:** 22 verified, 10 reported, 1 disputed.
-- **Random events:** 14 verified, 4 reported, 1 disputed. All are marked as approximate areas, with a warning that interactive events only happen once.
-- **Tips:** 10 verified (both guides agree), 18 reported (one guide).
-
-## 7. Missing or reduced
-
-- No in-game verification of anything.
-- Route distances are straight-line, not by road (the app says so).
-- One wrestling guide couldn't be read. Arm-break and single-leg takedown moves are left out because no source lists them.
-- The Day pack wasn't run through the airplane-mode test.
-
-## 8. Test results
-
-Run in headless Chromium on an emulated Pixel 7. **All 83 checks pass** (36 offline, 47 acceptance).
-
-**Airplane mode:** downloaded Compact + Detailed (about 10 s each on a local server). With the network off, restarted the app and zoomed from all of Leonida into Vice City, the Keys, the north and the Grassrivers. Every map tile loaded from the saved pack. Marker cards, building cards, cards, Goodies and saved progress all worked.
-
-**Other acceptance tests:**
-
-- **Zoom:** pinch, double-tap, +/− and district jump.
-- **Buildings:** red, blue and unknown buildings each draw correctly and open the right card.
-- **Goodies:** one tap, no shops or services.
-- **Filters and search:** filters, Only, saved presets, search with typos, and tapping a result to fly there.
-- **Saving and backup:** progress survives a restart; backup → wipe → restore with preview.
-- **Cards (offline):** flip, swipe, shuffle, filters, favourite, Know it / Still learning.
-- **Card details:** every cheat and wrestling card has all the required details.
-- **Accessibility:** dark mode, readable text size, tap targets of at least 40 px.
-- **Speed:** with all markers and buildings on and the CPU slowed 4×, the map runs at about 30 fps (median frame 33 ms, worst 5% 67 ms). That's on software graphics, so a real phone should be faster.
-
-**Bugs found and fixed during testing:**
-
-- An infinite loop that crashed the page when a pack finished downloading.
-- The page reloading in the middle of the first download.
-- The bottom panel hiding the last items in a list.
-- The whole cheat deck being hidden by the default no-spoilers setting. Now only unlock conditions that might name a mission are hidden behind a tap.
-
-How to rerun the tests: see `tests/README.md`.
-
-## 9. Known bugs and next fixes
-
-1. Not yet tried on Kris's actual phone, so that's the first thing to test.
-2. Check a sample of red and blue buildings against the game, and add a "report wrong colour" note.
-3. Run the airplane-mode test with the Day pack.
-4. Possibly road-based route distances.
-
----
-
-## Decisions needed from Kris
-
-- **Push to GitHub?** The repo `kralnu90/gtavi-map` is currently public. Make it private first, or confirm it can stay public.
-- **Hosting:** which free host to use (Cloudflare Pages, Netlify, or GitHub Pages if the repo stays public).
-
-## Project files
-
-- `DATA_SOURCES.md`: data audit (sources, licences, counts, gaps, pack sizes, exclusions)
-- `NOTES.md`: credits and licences
-- `README.md`: install and rebuild instructions
-- `CHANGELOG.md`: version history
-- `tests/`: end-to-end tests
+1. **Decision:** keep, move or take down the kralnugames.com address (see the top).
+2. **Kris to test:** open the live URL on the phone in Chrome → ⋮ → Add to Home screen → Settings → Offline map pack → download Compact + Detailed on Wi-Fi → airplane mode test. Not yet done on a real phone.
+3. Still not checked in-game: a sample of red and blue buildings, and the two new wrestling inputs.
+4. Known limits: see the Partial and Missing lists in FEATURE_CHECKLIST.md.
+5. The first deploy attempt with GitHub's standard Pages action failed, because only the repo owner can switch Pages on. The `gh-pages` branch route avoided that, and the failed run in the Actions history can be ignored.

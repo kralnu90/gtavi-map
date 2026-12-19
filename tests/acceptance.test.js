@@ -1,7 +1,7 @@
 // Acceptance tests 2-11, 14, 15 (offline test 1 is in full.js)
 const { chromium, devices } = require('playwright');
 const fs = require('fs');
-const OUT = process.argv[2]; const URL = 'http://127.0.0.1:8765/'; const APP = require('path').join(__dirname, '..', 'app') + '/';
+const OUT = process.argv[2]; const URL = process.argv[3] || 'http://127.0.0.1:8765/'; const APP = require('path').join(__dirname, '..', 'app') + '/';
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 const R = []; const ok = (n, p, i = '') => { R.push([p ? 'PASS' : 'FAIL', n, String(i).slice(0, 220)]); console.log(p ? 'PASS' : 'FAIL', n, String(i).slice(0, 220)); };
 (async () => {
