@@ -10,22 +10,19 @@ A personal, offline-first companion map for GTA VI's Leonida, built as an instal
 
 ## Install on an Android phone
 
-The app is a folder of static files (`app/`). It needs to be served over **HTTPS** once so Chrome can install it. After that it runs offline.
+**Live app:** https://kralnu90.github.io/gtavi-map/
 
-1. Host `app/` somewhere with HTTPS (see *Hosting* below). Or, for a quick test on the same Wi-Fi, run `python3 -m http.server 8080` inside `app/` and use Chrome's port forwarding: install from a plain LAN `http://` address isn't allowed.
-2. Open the address in **Chrome** on the phone.
-3. Chrome menu (⋮) → **Add to Home screen** → **Install**.
-4. Open the app from the home screen → **Settings → Offline map pack** → download **Night — Compact** (29.6 MB), then **Night — Detailed** (39.8 MB). Use Wi-Fi.
-5. Optionally tap **Storage → Ask the phone to keep my data**. Installed apps usually get this automatically.
-6. Test it: turn on airplane mode, close the app fully, reopen it and zoom around.
+1. Open that address in **Chrome** on the phone.
+2. Chrome menu (⋮) → **Add to Home screen** → **Install**.
+3. Open the app from the home screen → **Settings → Offline map pack** → download **Night — Compact** (29.6 MB), then **Night — Detailed** (39.8 MB). Use Wi-Fi.
+4. Optionally tap **Storage → Ask the phone to keep my data**. Installed apps usually get this automatically.
+5. Test it: turn on airplane mode, close the app fully, reopen it and zoom around.
 
 Your progress is stored on the phone (browser storage). Export a backup now and then (⭐ Mine → Backup & restore). Clearing Chrome's site data deletes the map pack **and** your progress.
 
-### Hosting (free options — nothing here costs money)
+### Hosting
 
-- **GitHub Pages:** free, but on a free GitHub plan it only works for a **public** repo. A private repo needs a paid plan, so don't enable this without deciding first.
-- **Cloudflare Pages** or **Netlify** free tier: can deploy from a private repo. The site URL itself is public but unlisted. `index.html` sets `noindex`.
-- Your own `kralnugames.com`: possible, but the brief says not without Kris's say-so.
+GitHub Pages, free for this public repo. The workflow in `.github/workflows/pages.yml` publishes the `app/` folder on every push to `main`. Nothing here costs money.
 
 ## Project layout
 

@@ -29,4 +29,4 @@ Full provenance, counts and rights notes: see `DATA_SOURCES.md`.
 
 ## Project rules (from the brief)
 
-Personal use only. No accounts, ads, analytics, tracking or backend. No paid services. Keep the repo private unless Kris says otherwise.
+Personal use only. No accounts, ads, analytics, tracking or backend. No paid services, no monetisation. On 19 Dec 2026 Kris decided the repo stays **public** and the app is hosted on **GitHub Pages** (free for public repos). It is not part of the Kralnu Games hub.

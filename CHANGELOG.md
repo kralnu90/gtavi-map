@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 19 Dec 2026
+- Confirmed enterable buildings (2+ sources) are dark red with a ★ symbol; reported ones (1 source) are light red with ⇥. Legend and building cards say which.
+- "Possibly enterable" buildings are grey with a dashed outline.
+- Disputed cheats carry a red label on both sides of the card.
+- Marker size setting now runs 70%–200%.
+- Hosted on GitHub Pages: https://kralnu90.github.io/gtavi-map/
+
 ## 0.1.0 — 18 Dec 2026
 - First build. Offline Leonida map with 10,175 community-reported markers in 65 categories.
 - 9,350 traced building footprints coloured red (enterable), blue (closed) or hatched (unknown), each with the reason for its colour and its sources.

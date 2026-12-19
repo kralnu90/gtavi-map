@@ -1,4 +1,4 @@
-# DATA_SOURCES.md — data audit for Kris's Leonida Map v0.1.0
+# DATA_SOURCES.md — data audit for Kris's Leonida Map v0.1.1
 
 Data built and checked on **18 December 2026**. Every count below comes from the bundled files (`app/data/stats.json` and the deck JSONs); the app shows the same numbers.
 
@@ -66,8 +66,8 @@ The **Goodies** preset turns on 43 categories: collectibles, money/loot, secrets
 |---|---|
 | Footprints traced from OG6 Day z5 tiles | **9,350** |
 | With a name (from GTADB/OG6) | 5,428 |
-| **Enterable — confirmed** (2+ independent sources agree) | **347** (red) |
-| **Enterable — reported** (one source) | **2,632** (red) |
+| **Enterable — confirmed** (2+ independent sources agree) | **347** (dark red, ★ up close) |
+| **Enterable — reported** (one source) | **2,632** (light red, ⇥ up close) |
 | Possibly enterable (only a shop/service pin inside; no direct evidence) | 53 (grey, dashed outline) |
 | **Closed — reported** (pale map shade and no interior evidence, or a source says no interior) | **3,752** (blue) |
 | **Unknown** (no evidence, or mixed shade) | **2,566** (hatched blue-grey) |

@@ -3,3 +3,14 @@ __pycache__/
 *.pyc
 .DS_Store
 scratch/
+# local / private
+.env
+.env.*
+*.local
+*.key
+*.pem
+.claude/
+.vscode/
+build/
+out/
+test-output/

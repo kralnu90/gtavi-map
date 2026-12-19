@@ -42,7 +42,7 @@ const R = []; const ok = (n, p, i = '') => { R.push([p ? 'PASS' : 'FAIL', n, Str
 
   // ---- 3 red/blue buildings
   const pick = (st) => Object.entries(meta).find(([, v]) => v.status === st && (st === 'likely' || free(v)));
-  const colours = { confirmed: '#e5484d', reported: '#e5484d', closed: '#3b6fd8' };
+  const colours = { confirmed: '#a3131b', reported: '#ff8a8f', closed: '#3b6fd8' };
   for (const [st, want] of [['confirmed', /Enterable/], ['reported', /Enterable/], ['closed', /Closed/i], ['unknown', /Unknown/i], ['likely', /Possibly enterable/i]]) {
     const e = pick(st); if (!e) { ok(`3 building ${st} sample exists`, false); continue; }
     await closeSheet(); await fly(e[1].x, e[1].y, 8.4); await idle(); await sleep(300);
