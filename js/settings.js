@@ -6,6 +6,12 @@ import { setStyle, refreshAll } from "./map.js";
 import { packIndex, installed, download, stop, remove, storageInfo, requestPersist, mb, isRunning, updatesAvailable } from "./offline.js";
 
 export const CHANGES = [
+  { v: "0.1.1", date: "19 Dec 2026", items: [
+    "Confirmed enterable buildings (2+ sources) are now dark red with a ★; reported ones (1 source) are light red with ⇥. Legend and building cards updated.",
+    "“Possibly enterable” buildings are now grey with a dashed outline.",
+    "Disputed cheats show a red label on both sides of the card.",
+    "Now hosted on GitHub Pages.",
+  ] },
   { v: "0.1.0", date: "18 Dec 2026", items: [
     "First build: offline Leonida map with 10,175 community-reported markers in 65 categories.",
     "Building layer: 9,350 traced footprints coloured red (enterable), blue (closed) or hatched (unknown), each with the reason for its colour.",
@@ -61,7 +67,7 @@ function displayPage() {
       <h4>Building types</h4><div class="chips" id="bt">${BTYPES.map(([k, l]) => `<button class="chip ${!types || types.includes(k) ? "on" : ""}" data-b="${k}">${l}</button>`).join("")}</div>
       <p class="muted">Types are guesses from names and nearby pins; most footprints have no name, so keep “Unnamed / other” on unless you want only named places.</p>
       <h4>Found markers</h4>${seg("foundMode", [["hide", "Hide"], ["dim", "Dim"], ["show", "Show"]], s)}
-      <h4>Marker size</h4>${seg("markerSize", [[0.8, "Small"], [1, "Normal"], [1.3, "Large"], [1.7, "Huge"]], s)}
+      <h4>Marker size</h4>${seg("markerSize", [[0.7, "70%"], [1, "100%"], [1.4, "140%"], [2, "200%"]], s)}
       <h4>Marker names</h4>${seg("names", [["off", "Off"], ["selected", "Selected only"], ["always", "Always"]], s)}
       ${tog("labels", "District labels", s)}
       ${tog("rails", "Transit lines (railways)", s)}

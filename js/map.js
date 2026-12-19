@@ -62,7 +62,8 @@ function glyphIcon(txt, bg, fg = "#fff", size = 30) {
 export function addImages() {
   for (const k of Object.keys(D.kinds)) if (!map.hasImage("k-" + k)) map.addImage("k-" + k, makeIcon(k), { pixelRatio: 2 });
   if (!map.hasImage("hatch")) map.addImage("hatch", hatch());
-  if (!map.hasImage("door")) map.addImage("door", glyphIcon("⇥", "#c62f35"), { pixelRatio: 2 });
+  if (!map.hasImage("door")) map.addImage("door", glyphIcon("⇥", "#ff9aa0", "#5a0006"), { pixelRatio: 2 }); // reported: light
+  if (!map.hasImage("door-conf")) map.addImage("door-conf", glyphIcon("★", "#9e1219"), { pixelRatio: 2 }); // confirmed: dark + star
   if (!map.hasImage("tick")) map.addImage("tick", glyphIcon("✓", "#1d7a46"), { pixelRatio: 2 });
   if (!map.hasImage("qmark")) map.addImage("qmark", glyphIcon("?", "#55606e", "#fff", 24), { pixelRatio: 2 });
 }
@@ -115,6 +116,8 @@ export function setRasterMax(max) {
   setStyle(settings().style);
 }
 
+// confirmed = dark red, reported = light red, likely = grey, closed = blue (unknown uses the hatch layer)
+const BLD_FILL = ["match", ["get", "s"], 3, "#a3131b", 2, "#ff8a8f", 1, "#7c8796", -1, "#3b6fd8", "#7c8796"];
 const EMPTY = { type: "FeatureCollection", features: [] };
 function addLayers() {
   const s = settings();
@@ -127,25 +130,25 @@ function addLayers() {
   map.addLayer({ id: "rails", type: "line", source: "rails", layout: { visibility: "none", "line-cap": "round" },
     paint: { "line-color": "#c77dff", "line-width": ["interpolate", ["linear"], ["zoom"], 3, 1.5, 8, 5], "line-opacity": 0.85 } });
   // ---- buildings
-  const fillColour = ["match", ["get", "s"], 3, "#e5484d", 2, "#e5484d", 1, "#7c8796", -1, "#3b6fd8", "#7c8796"];
+  const fillColour = BLD_FILL;
   map.addLayer({ id: "bld-fill", type: "fill", source: "bld", "source-layer": "buildings", minzoom: 5.5,
     filter: ["!=", ["get", "s"], 0],
     paint: { "fill-color": fillColour, "fill-opacity": ["case",
       ["any", ["boolean", ["feature-state", "visited"], false], ["boolean", ["feature-state", "looted"], false]], 0.25,
-      ["match", ["get", "s"], 3, 0.62, 2, 0.55, -1, 0.42, 1, 0.3, 0.3]] } });
+      ["match", ["get", "s"], 3, 0.85, 2, 0.6, -1, 0.42, 1, 0.3, 0.3]] } });
   map.addLayer({ id: "bld-unknown", type: "fill", source: "bld", "source-layer": "buildings", minzoom: 5.5,
     filter: ["==", ["get", "s"], 0], paint: { "fill-pattern": "hatch", "fill-opacity": 0.9 } });
   map.addLayer({ id: "bld-line", type: "line", source: "bld", "source-layer": "buildings", minzoom: 5.5,
     paint: {
-      "line-color": ["match", ["get", "s"], 3, "#ff7b7f", 2, "#ff6b6b", 1, "#ff6b6b", -1, "#7aa2ff", "#8d97a5"],
-      "line-width": ["interpolate", ["linear"], ["zoom"], 6, ["match", ["get", "s"], 3, 1.6, 2, 1.3, 0.6], 9, ["match", ["get", "s"], 3, 3.4, 2, 2.8, 1, 2.2, -1, 1.4, 0.8]],
+      "line-color": ["match", ["get", "s"], 3, "#ff3b45", 2, "#ffb3b6", 1, "#b4bfcd", -1, "#7aa2ff", "#8d97a5"],
+      "line-width": ["interpolate", ["linear"], ["zoom"], 6, ["match", ["get", "s"], 3, 2, 2, 1, 1, 1, 0.6], 9, ["match", ["get", "s"], 3, 4, 2, 1.8, 1, 2.2, -1, 1.4, 0.8]],
       "line-dasharray": ["match", ["get", "s"], 1, ["literal", [2, 1.5]], ["literal", [1, 0]]],
     } });
   map.addLayer({ id: "bld-sel", type: "line", source: "bld", "source-layer": "buildings", filter: ["==", ["get", "id"], ""],
     paint: { "line-color": "#ffffff", "line-width": 4 } });
   map.addLayer({ id: "bld-door", type: "symbol", source: "bld", "source-layer": "buildings", minzoom: 7.6,
     filter: [">=", ["get", "s"], 2],
-    layout: { "icon-image": "door", "icon-size": 0.75, "icon-allow-overlap": false, "symbol-placement": "point" } });
+    layout: { "icon-image": ["match", ["get", "s"], 3, "door-conf", "door"], "icon-size": 0.75, "icon-allow-overlap": false, "symbol-placement": "point" } });
   map.addLayer({ id: "bld-q", type: "symbol", source: "bld", "source-layer": "buildings", minzoom: 8.4,
     filter: ["==", ["get", "s"], 0], layout: { "icon-image": "qmark", "icon-size": 0.6, "icon-allow-overlap": false } });
   map.addSource("bticks", { type: "geojson", data: EMPTY });
@@ -233,7 +236,7 @@ export function refreshBuildings() {
   map.setFilter("bld-door", ["all", [">=", ["get", "s"], 2], tf]);
   // enterable highlight off => render enterable like neutral
   map.setPaintProperty("bld-fill", "fill-color", s.enterHighlight
-    ? ["match", ["get", "s"], 3, "#e5484d", 2, "#e5484d", 1, "#7c8796", -1, "#3b6fd8", "#7c8796"]
+    ? BLD_FILL
     : ["match", ["get", "s"], -1, "#3b6fd8", "#6f7b8b"]);
   refreshBuildingTicks();
 }

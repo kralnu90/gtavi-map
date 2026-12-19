@@ -144,11 +144,12 @@ function legend() {
   openPage({ title: "Legend", state: "half", key: "legend", render: (el) => {
     const c = D.stats.building_status;
     el.append(h(`
-    <div class="legend-item"><span class="swatch sw-red"></span><div><b>Enterable</b> — confirmed (${c.confirmed}) or reported (${c.reported}). Red fill, thick red outline, door ⇥ symbol up close.</div></div>
-    <div class="legend-item"><span class="swatch sw-likely"></span><div><b>Possibly enterable</b> (${c.likely}) — a shop/service pin sits inside. Dashed red outline.</div></div>
+    <div class="legend-item"><span class="swatch sw-conf"></span><div><b>Enterable — confirmed</b> (${c.confirmed}) — two or more independent sources agree. <b>Dark red</b>, thick solid outline, ★ symbol up close.</div></div>
+    <div class="legend-item"><span class="swatch sw-rep"></span><div><b>Enterable — reported</b> (${c.reported}) — one source only (usually the map-shade reading). <b>Light red</b>, thin outline, ⇥ symbol up close.</div></div>
+    <div class="legend-item"><span class="swatch sw-likely"></span><div><b>Possibly enterable</b> (${c.likely}) — only a shop/service pin sits inside. Grey with a dashed outline.</div></div>
     <div class="legend-item"><span class="swatch sw-blue"></span><div><b>Closed</b> (${c.closed}) — reported as scenery only. Blue, thin outline.</div></div>
     <div class="legend-item"><span class="swatch sw-unk"></span><div><b>Unknown</b> (${c.unknown}) — no data. Grey hatching, “?” up close. Unknown never means closed.</div></div>
-    <div class="legend-item"><span class="swatch" style="background:#1d7a46;border-radius:50%;width:30px;color:#fff;text-align:center">✓</span><div>Visited or looted by you (building fades a little, stays red).</div></div>
+    <div class="legend-item"><span class="swatch" style="background:#1d7a46;border-radius:50%;width:30px;color:#fff;text-align:center">✓</span><div>Visited or looted by you (building fades a little, keeps its colour).</div></div>
     <div class="flagbox"><b>How the game shows it:</b> on the in-game pause map, guides report that darker blue-grey footprints usually have an interior and pale ones are scenery. This app recolours known access <b>red</b> so it pops. “Enterable” can mean just a garage, lobby, corridor or one shop floor, and some only open during a mission.</div>
     <p class="muted">Most closed/enterable readings are automated readings of that map shading from community map captures (GTADB) — reported, not tested in-game. Tap any building to see exactly why it has its colour.</p>
     <h4>Markers</h4><p class="muted">Rings with emoji are markers; faded = found (Settings → Found markers). Numbered gold circles are clusters — tap to zoom in.</p>`));

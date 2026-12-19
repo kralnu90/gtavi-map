@@ -120,7 +120,7 @@ function steps(arr) { return `<ol class="steps">${arr.map((s) => `<li>${esc(s).r
 
 function front(c) {
   if (c.kind === "info") return `<h2>${esc(c.title)}</h2><p class="big">${esc(c.front)}</p><p class="muted">Tap to flip.</p>`;
-  if (c.deck === "cheats") return `<span class="badge">${esc(c.category)}</span>${c.status === "disputed" ? `<span class="badge red">Disputed — may not exist</span>` : ""}<h2>${esc(c.title)}</h2>
+  if (c.deck === "cheats") return `<span class="badge">${esc(c.category)}</span>${c.status === "disputed" ? `<span class="badge red">Disputed — may not exist</span>` : c.status === "disputed-unlock" ? `<span class="badge red">Unlock disputed</span>` : ""}<h2>${esc(c.title)}</h2>
     <div class="arrows">${c.sequence.map((s) => `<span>${ARROW[s]}</span>`).join("")}</div><p class="muted">Phone up (D-pad ↑) · hold ${S().settings.console === "xbox" ? "LB + RB" : "L1 + R1"} · enter arrows</p>`;
   if (c.deck === "wrestling") return `<span class="badge">${esc(c.category)}</span>${confBadge(c)}<h2>${esc(c.title)}</h2><p class="big">👤 ${esc(c.character)}<br>📍 ${esc(c.position)}</p>
     ${c.category === "Move" ? `<p class="muted">What's the input on ${S().settings.console === "xbox" ? "Xbox" : "PS5"}? Flip to check.</p>` : ""}`;
@@ -133,7 +133,8 @@ function back(c) {
   if (c.kind === "info") return `<h2>${esc(c.title)}</h2><p class="big">${lines(c.back)}</p>${prov(c)}`;
   if (c.deck === "cheats") {
     const ps = `<p><b>PS5:</b> ${esc(c.entry.ps5)}</p>`, xb = `<p><b>Xbox:</b> ${esc(c.entry.xbox)}</p>`;
-    return `<h2>${esc(c.title)}</h2><p class="big">${esc(c.effect)}</p>${S().settings.spoiler >= 1 || c.unlock === "Finish the story" ? `<p><b>Unlock:</b> ${esc(c.unlock)}</p>` : `<details class="spoil" onclick="event.stopPropagation()"><summary>Unlock (may name a mission) — tap to reveal</summary><p>${esc(c.unlock)}</p></details>`}
+    const badge = c.status === "disputed" ? `<span class="badge red">Disputed — may not exist</span>` : c.status === "disputed-unlock" ? `<span class="badge red">Unlock condition disputed</span>` : "";
+    return `${badge}<h2>${esc(c.title)}</h2><p class="big">${esc(c.effect)}</p>${S().settings.spoiler >= 1 || c.unlock === "Finish the story" ? `<p><b>Unlock:</b> ${esc(c.unlock)}</p>` : `<details class="spoil" onclick="event.stopPropagation()"><summary>Unlock (may name a mission) — tap to reveal</summary><p>${esc(c.unlock)}</p></details>`}
       <div class="arrows">${c.sequence.map((s) => `<span>${ARROW[s]}</span>`).join("")}</div>
       ${S().settings.console === "xbox" ? xb + ps : ps + xb}<div class="warnbox">${esc(c.warning)}</div>${flag(c)}${prov(c)}`;
   }

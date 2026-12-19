@@ -146,7 +146,7 @@ export async function addToList(itemId) {
 }
 
 // ---------------- buildings
-const STATUS_TXT = { confirmed: ["Enterable — confirmed", "red", "Two or more independent sources"], reported: ["Enterable — reported", "red", "One source"],
+const STATUS_TXT = { confirmed: ["Enterable — confirmed ★", "red", "Two or more independent sources agree (dark red on the map)"], reported: ["Enterable — reported", "red", "One source only — not confirmed (light red on the map)"],
   likely: ["Possibly enterable", "amber", "A shop/service pin sits here"], closed: ["Closed — reported", "blue", "Scenery-only per source"], unknown: ["Unknown", "", "No data"] };
 const TYPE_TXT = { house: "House / residential", shop: "Shop", food: "Food & drink", hotel: "Hotel", garage: "Garage / workshop", services: "Services", nightlife: "Nightlife / bar",
   government: "Government / police", industrial: "Industrial", landmark: "Landmark", leisure: "Leisure", office: "Office", transport: "Transport", other: "Building" };
@@ -175,7 +175,7 @@ function showBuilding(id, b, cx, cy) {
     const visited = !!st.visited[id], looted = !!st.looted[id], note = st.notes[id];
     const contents = (b.contents || []).map((i) => D.byId.get(i)).filter(Boolean);
     el.append(h(`<div class="stack">
-      <div class="legend-item"><span class="swatch ${b.status === "closed" ? "sw-blue" : b.status === "likely" ? "sw-likely" : b.status === "unknown" ? "sw-unk" : "sw-red"}"></span>
+      <div class="legend-item"><span class="swatch ${b.status === "closed" ? "sw-blue" : b.status === "likely" ? "sw-likely" : b.status === "unknown" ? "sw-unk" : b.status === "confirmed" ? "sw-conf" : "sw-rep"}"></span>
         <div><b style="font-size:1.2rem">${esc(label)}</b><div class="muted">${esc(why)}</div></div></div>
       <dl class="kv"><dt>Name</dt><dd>${esc(name)}${b.aka?.length ? `<br><span class="muted">also: ${esc(b.aka.join(", "))}</span>` : ""}</dd>
         <dt>Type</dt><dd>${esc(TYPE_TXT[b.type] || b.type || "Building")}</dd>
