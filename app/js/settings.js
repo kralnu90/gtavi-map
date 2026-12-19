@@ -10,6 +10,7 @@ export const CHANGES = [
     "Confirmed enterable buildings (2+ sources) are now dark red with a ★; reported ones (1 source) are light red with ⇥. Legend and building cards updated.",
     "“Possibly enterable” buildings are now grey with a dashed outline.",
     "Disputed cheats show a red label on both sides of the card.",
+    "Wrestling: added Single-leg takedown and Arm break (disputed — sources give different buttons).",
     "Now hosted on GitHub Pages.",
   ] },
   { v: "0.1.0", date: "18 Dec 2026", items: [

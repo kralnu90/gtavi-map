@@ -91,7 +91,7 @@ Validation of the shade reading: of the 418 footprints GTADB or OG6 independentl
 | Random Events | 19 (+1 intro) | 14 verified (2+ sources), 4 reported, 1 disputed. 170 OG6 event pins linked to cards. **Every** event card is flagged "approximate area" (community-reported spots, not exact triggers). |
 | Tips and Tricks | 28 (+1 intro) | 10 verified (both guides), 18 reported (one guide) |
 | Cheat Codes | 62 (+1 intro) | 57 verified. 4 have a verified code but a **disputed unlock** ($250,000; Unlimited Focus; Attack Force; Cycle Weather). 1 is **disputed — may not exist** (Super Jump, listed by only 2 of 6 sources). |
-| Wrestling Moves | 33 (+1 intro) | 22 verified, 10 reported, 1 disputed |
+| Wrestling Moves | 35 (+1 intro) | 23 verified, 10 reported, 2 disputed (Single-leg takedown verified and Arm break disputed, both added 19 Dec 2026) |
 
 Cheat sequences: all 61 main codes matched **exactly** across gtaside, gtaboom, guiasgta6, chatexploded and gta6.mgame.gg (howtoplayhub matched its subset). Typo notes are on Rhino Tank and All Explosive Weapons, where one source mistyped them.
 
@@ -108,7 +108,7 @@ Cheat sequences: all 61 main codes matched **exactly** across gtaside, gtaboom, 
 - **Not "all" of anything.** These are the markers and buildings the community has reported so far. Interiors are mostly an automated reading of map shading, not an in-game test.
 - 2,566 buildings are unknown and 62 have no evidence at all. Footprint tracing misses some small or merged buildings, and joins some neighbours.
 - Random-event spots are approximate. Events have no map marker in the game.
-- One wrestling page (gta6direct) was script-only and couldn't be read. No source lists an arm-break or single-leg takedown, so we left them out.
+- One wrestling page (gta6direct) was script-only and couldn't be read. Arm break and single-leg takedown were added on 19 Dec 2026 from outputlag.com and khelnow.com. The single-leg input matches across both. The arm-break input conflicts (Square/X vs R2/RT), so that card is Disputed.
 - District outlines are OG6's approximations; there's no official boundary data.
 - "Next nearby" and routes use straight-line distance, not road distance (labelled in the app).
 
@@ -125,7 +125,7 @@ Recommended install: Compact + Detailed = **69.4 MB**. All three = 151.9 MB. App
 ## 6. Card sources (facts only, rewritten)
 
 - **Cheats:** gtaside.com, gtaboom.com, guiasgta6.com, chatexploded.com, gta6.mgame.gg, howtoplayhub.com (theloadout.com read for comparison). Red Bull and games.gg pages came back empty or blocked.
-- **Wrestling:** beebom.com (16 Dec 2026), gtadojo.com, stealthygaming.com (an aggregator, so it counts as one source).
+- **Wrestling:** beebom.com (16 Dec 2026), gtadojo.com, stealthygaming.com (an aggregator, so it counts as one source), outputlag.com and khelnow.com (4 Dec 2026), the last two read 19 Dec 2026. sportskeeda.com, gamerant.com and mobalytics.gg refused automated reading.
 - **Random events:** gtaside.com, openleonida.com, gta6pocket.com, gta6playertools.com.
 - **Tips:** neonquestlog.com beginner tips (built on GameSpot and Polygon hands-on guides; updated 14 Dec 2026) and gta6soft.com beginner tips (checked 20 Nov 2026).
 - **Enterable-shade rule:** sixstargames.com (citing GamesRadar+, Dexerto, GameRiv and Insider Gaming).

@@ -5,6 +5,7 @@
 - "Possibly enterable" buildings are grey with a dashed outline.
 - Disputed cheats carry a red label on both sides of the card.
 - Marker size setting now runs 70%–200%.
+- Wrestling deck: added Single-leg takedown (verified) and Arm break (disputed: sources give different buttons). 35 moves.
 - Hosted on GitHub Pages: https://kralnu90.github.io/gtavi-map/
 
 ## 0.1.0 — 18 Dec 2026

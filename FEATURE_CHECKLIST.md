@@ -101,7 +101,7 @@
 
 | Feature | Status | Notes |
 |---|---|---|
-| Four decks present | Done | Events 19, Tips 28, Cheats 62, Wrestling 33. |
+| Four decks present | Done | Events 19, Tips 28, Cheats 62, Wrestling 35. |
 | Tap or swipe to flip; next / previous; swipe navigation | Done | |
 | Shuffle, search, favourites, Know it / Still learning, per-deck progress | Done | |
 | Filter by category, character, confidence | Done | |
@@ -112,7 +112,7 @@
 | Cheat practice mode | Done | |
 | Disputed cheats labelled | Done | Super Jump shows "Disputed — may not exist" on both faces. Four codes show "Unlock disputed". |
 | Wrestling: character, position, prerequisites, PS5 and Xbox steps | Done | |
-| Wrestling: arm break and single-leg takedown | Missing | See the build report: newer guides mention them, but this session couldn't read those sites to cross-check inputs. |
+| Wrestling: arm break and single-leg takedown | Done | Added 19 Dec 2026. Single-leg: verified (2 sources agree). Arm break: **disputed**, because the sources give different buttons; both versions are on the card. |
 | Works offline | Done | Tested. |
 
 ## Backup, restore and updates

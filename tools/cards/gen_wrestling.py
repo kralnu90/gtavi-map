@@ -6,13 +6,16 @@ Inputs are Default control scheme; Classic swaps Square/X for Circle/B on melee/
 import json, sys
 CHECKED = "2026-12-18"
 CLASSIC = "Classic scheme: use Circle (PS5) / B (Xbox) wherever Square / X appears."
-def mv(id, title, who, pos, pre, ps5, xbox, does, fail, conf, src, note=None, timing=None, lethal=None, category="Move"):
+def mv(id, title, who, pos, pre, ps5, xbox, does, fail, conf, src, note=None, timing=None, lethal=None, category="Move", checked=None):
     return dict(id="wr-" + id, deck="wrestling", title=title, category=category, character=who, position=pos,
                 prerequisites=pre, ps5Steps=ps5, xboxSteps=xbox, classicNotes=CLASSIC, timing=timing,
                 effect=does, lethal=lethal, failureNotes=fail, confidence=conf, sources=src, disagreement=note,
-                checked=CHECKED, spoiler=0)
+                checked=checked or CHECKED, spoiler=0)
 B, S, D = "beebom.com", "stealthygaming.com", "gtadojo.com"
+O, K = "outputlag.com", "khelnow.com"  # added 19 Dec 2026 (khelnow published 2 Dec, updated 4 Dec 2026)
 cards = [
+mv("single-leg","Single-leg takedown","Lucia (one source); other source doesn't say","Front grapple","Grab from the front. Stick direction is camera-relative: down-left with the camera behind you.",["Hold R2 to grab","Push Left Stick down-left","Hold Square (don't tap)"],["Hold RT to grab","Push Left Stick down-left","Hold X (don't tap)"],"Drops for one leg and takes the opponent to the ground.","Tapping instead of holding gives a strike. Search results also say heavy or healthy opponents may get a hip toss instead.","verified",[O,K],note="Both sources agree on the input. Only outputlag says it's Lucia's move; khelnow doesn't name a character.",checked="2026-12-19"),
+mv("arm-break","Arm break (ground and standing)","Lucia (one source); other source doesn't say","Front grapple","Grab from the front. \"Stick back\" = pull the Left Stick toward you (down).",["Ground (outputlag): hold R2, stick back + Square to take them down, then stick back + Square again to break the arm","Standing (outputlag): hold R2, stick down-left + Square, then stick back + Square","khelnow instead: hold R2, flick stick down + R2 twice (shoulder), or down-left + R2 then down + R2 (twist)"],["Ground (outputlag): hold RT, stick back + X to take them down, then stick back + X again to break the arm","Standing (outputlag): hold RT, stick down-left + X, then stick back + X","khelnow instead: hold RT, flick stick down + RT twice (shoulder), or down-left + RT then down + RT (twist)"],"Takes the opponent's arm out of the fight.","After the first input you can mash Square / X for ground punches instead.","disputed",[O,K],note="Sources disagree on the button (Square/X vs R2/RT) and on whether there are separate shoulder/twist versions. Try outputlag's Square/X version first; it says it checked in-game help text.",lethal="Not stated by either source.",checked="2026-12-19"),
 mv("lock-on","Lock on","Both","Any","Holster your weapon first for fists (tap L1 / LB).",["Hold L2"],["Hold LT"],"Locks onto and strafes around one opponent.","Weapon still out: you'll aim instead.", "verified", [B,S,D], category="Foundation"),
 mv("punch","Punch / kick","Both","Close","Locked on, weapon holstered.",["Press Square"],["Press X"],"Light strike; punch or kick depends on distance.","Too far away: you swing at air.","verified",[S,D],category="Foundation"),
 mv("heavy","Heavy attack","Both","Close","Locked on.",["Hold Square"],["Hold X"],"Slower, harder hit.","Opponent hits you during the wind-up — use it after a dodge.","verified",[S,D],category="Foundation"),
@@ -50,5 +53,6 @@ mv("slap","Slap","Both","Close, not in a fight stance","Holster first (tap L1 / 
 intro = dict(id="wr-intro", deck="wrestling", kind="info", title="How fighting works", spoiler=0, checked=CHECKED, sources=[B,S,D], confidence="verified",
              front="Lock on, grab, then pick the move with position + stick.",
              back="• Holster (L1 / LB), lock on (L2 / LT).\n• Grab with R2 / RT. Where you stand (front, side, behind) changes the move.\n• Square / X with a stick direction picks the wrestling move.\n• Soften strong opponents with hits first or they break free.\n• Release Square / X before moving the stick, or you'll go into a choke.\n• All moves are available from the start (no unlocks), per GameDaily via stealthygaming.\n• Arm-break and single-leg takedown: no source we checked lists them, so they are not in this deck.")
+cards.sort(key=lambda c: c["category"] != "Foundation")  # basics first, then moves
 json.dump([intro] + cards, open(sys.argv[1], "w"), ensure_ascii=False, indent=0)
 print(len(cards), "wrestling cards")
