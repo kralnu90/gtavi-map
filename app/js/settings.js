@@ -3,9 +3,16 @@ import { D } from "./data.js";
 import { S, settings, set, save, on as onStore, resetProgress, resetCards, resetSettings, resetEverything, restoreSafety, getSafety, DEFAULT_SETTINGS } from "./store.js";
 import { openPage, esc, h, toast, rerender, confirmBox, modal, topKey } from "./ui.js";
 import { setStyle, refreshAll } from "./map.js";
+import { installPrompt, isInstalled, promptInstall, getLatest } from "./main.js";
 import { packIndex, installed, download, stop, remove, storageInfo, requestPersist, mb, isRunning, updatesAvailable } from "./offline.js";
 
 export const CHANGES = [
+  { v: "0.1.2", date: "19 Dec 2026", items: [
+    "Now listed in the Apps section of kralnugames.com.",
+    "New Install button in Settings (shows only when your phone can install it).",
+    "New ‘Get latest version’ button in What's New — it never deletes your offline map or progress.",
+    "About now has a Send feedback button (hello@kralnugames.com).",
+  ]},
   { v: "0.1.1", date: "19 Dec 2026", items: [
     "Confirmed enterable buildings (2+ sources) are now dark red with a ★; reported ones (1 source) are light red with ⇥. Legend and building cards updated.",
     "“Possibly enterable” buildings are now grey with a dashed outline.",
@@ -35,6 +42,7 @@ function render(el) {
   const ver = D.version || {};
   const packs = S().packs, any = Object.values(packs).some((p) => p.complete);
   el.append(h(`<ul class="list">
+    ${installPrompt && !isInstalled() ? row("📲", "Install on this phone", "Adds it to your home screen", "install") : ""}
     ${row("🗺️", "Offline map pack", any ? "Installed — works in airplane mode" : "Not downloaded yet — tap to download", "offline")}
     ${row("🎨", "Map display", "Style, buildings, markers, labels", "display")}
     ${row("🃏", "Cards & spoilers", "Spoiler level, controller buttons", "cards")}
@@ -43,8 +51,9 @@ function render(el) {
     ${row("ℹ️", "About, credits & data sources", "", "about")}
     ${row("🧯", "Reset…", "Separate, confirmed resets", "reset")}
   </ul>
-  <p class="muted" style="text-align:center">Kris's Leonida Map · v${esc(ver.app)} · data ${esc(ver.data)}<br>Personal, offline, no accounts, no tracking.</p>`));
-  const pages = { offline: offlinePage, display: displayPage, cards: cardsPage, storage: storagePage, news: showWhatsNew, about: aboutPage, reset: resetPage };
+  <p class="muted" style="text-align:center">Kris's Leonida Map · v${esc(ver.app)} · data ${esc(ver.data)}<br>A Kralnu Games app · offline, no accounts, no tracking.</p>`));
+  const install = async () => { if (await promptInstall()) rerender(); };
+  const pages = { install, offline: offlinePage, display: displayPage, cards: cardsPage, storage: storagePage, news: showWhatsNew, about: aboutPage, reset: resetPage };
   el.querySelectorAll("[data-p]").forEach((b) => (b.onclick = () => pages[b.dataset.p]()));
 }
 
@@ -171,7 +180,13 @@ function storagePage() {
 export function showWhatsNew() {
   openPage({ title: "✨ What's new", state: "half", key: "news", render: (el) => {
     el.append(h(CHANGES.map((c) => `<h4>Version ${esc(c.v)} — ${esc(c.date)}</h4><ul class="bul">${c.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`).join("") +
-      `<p class="muted">Your progress, notes and markers are kept across updates.</p>`));
+      `<p class="muted">Your progress, notes, markers and offline map are kept across updates.</p>
+      <button class="btn primary" id="latest" style="width:100%">⟳ Get latest version</button>`));
+    el.querySelector("#latest").onclick = async () => {
+      toast("Checking for a newer version…");
+      const r = await getLatest();
+      toast({ current: `You're up to date (v${D.version.app}).`, offline: "You're offline — connect to check for updates.", error: "Couldn't reach the server. Try again later.", updating: "Updating…" }[r]);
+    };
   } });
 }
 
@@ -185,6 +200,8 @@ function aboutPage() {
       <p>A personal, unofficial companion map. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No Rockstar artwork, logos or fonts are used.</p></div>
       <h4>Credits</h4>
       <p><b>Ideas, design and testing by Kris. Built with Claude, an AI by Anthropic. Produced with Muse, an AI by Meta.</b></p>
+      <p>A <b>Kralnu Games</b> app · <a href="https://kralnugames.com/" target="_blank" rel="noopener">kralnugames.com</a> · <a href="mailto:hello@kralnugames.com">hello@kralnugames.com</a></p>
+      <a class="btn" style="display:block;text-align:center" href="mailto:hello@kralnugames.com?subject=Leonida%20Map%20feedback">✉️ Send feedback or report a wrong pin / building</a>
       <h4>Map data credits</h4>
       <ul class="bul">
         <li><b>Map data and base map tiles</b> from <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Changed: tiles re-packed, markers re-categorised and merged, building footprints traced from the tiles.</li>

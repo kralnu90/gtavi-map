@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 — 19 Dec 2026
+- Listed in the Apps section of the Kralnu Games hub (kralnugames.com/apps/), at Kris's request.
+- Settings: Install button (only when the phone can install it); What's New: "Get latest version" (refreshes the app files only, never the offline map packs or saved progress).
+- About: Kralnu Games name, kralnugames.com, hello@kralnugames.com and a Send feedback button.
+- Removed the "noindex" tag now that the app is linked from the hub.
+
 ## 0.1.1 — 19 Dec 2026
 - Confirmed enterable buildings (2+ sources) are dark red with a ★ symbol; reported ones (1 source) are light red with ⇥. Legend and building cards say which.
 - "Possibly enterable" buildings are grey with a dashed outline.

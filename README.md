@@ -12,6 +12,8 @@ A personal, offline-first companion map for GTA VI's Leonida, built as an instal
 
 **Live app:** https://kralnugames.com/gtavi-map/
 
+Listed in the Apps section of the Kralnu Games hub: https://kralnugames.com/apps/
+
 (GitHub Pages publishes it at kralnu90.github.io/gtavi-map/, which redirects there because the account's main GitHub site uses the kralnugames.com domain.)
 
 1. Open that address in **Chrome** on the phone.

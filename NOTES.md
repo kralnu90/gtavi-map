@@ -29,4 +29,4 @@ Full provenance, counts and rights notes: see `DATA_SOURCES.md`.
 
 ## Project rules (from the brief)
 
-Personal use only. No accounts, ads, analytics, tracking or backend. No paid services, no monetisation. On 19 Dec 2026 Kris decided the repo stays **public** and the app is hosted on **GitHub Pages** (free for public repos). It is not part of the Kralnu Games hub.
+Personal use only. No accounts, ads, analytics, tracking or backend. No paid services, no monetisation. On 19 Dec 2026 Kris decided the repo stays **public** and the app is hosted on **GitHub Pages** (free for public repos). On 19 Dec 2026 Kris asked for it to be added to the **Apps section of the Kralnu Games hub** (kralnugames.com/apps/); it has a card there and a hub news post. A Ko-fi button was deliberately **not** added inside the map app, because Kris said this project has no monetisation (the hub footer already has Ko-fi).

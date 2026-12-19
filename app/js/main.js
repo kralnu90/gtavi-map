@@ -183,6 +183,30 @@ async function whatsNew() {
 
 // service worker
 let wantReload = false;
+// Install button (shown in Settings only when Chrome offers it and the app isn't installed yet)
+export let installPrompt = null;
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installPrompt = e; });
+window.addEventListener("appinstalled", () => { installPrompt = null; toast("Installed — open it from your home screen."); });
+export const isInstalled = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+export async function promptInstall() {
+  if (!installPrompt) return false;
+  installPrompt.prompt(); const r = await installPrompt.userChoice; installPrompt = null; return r.outcome === "accepted";
+}
+/** "Get latest version": check the server, apply a waiting update, or force a fresh copy. Progress and map packs are kept. */
+export async function getLatest() {
+  if (!navigator.onLine) return "offline";
+  const reg = await navigator.serviceWorker?.getRegistration();
+  try { await reg?.update(); } catch {}
+  await new Promise((r) => setTimeout(r, 1500));
+  if (reg?.waiting) { wantReload = true; reg.waiting.postMessage("skipWaiting"); return "updating"; }
+  let server = null;
+  try { server = (await (await fetch("data/version.json", { cache: "no-store" })).json()).app; } catch { return "error"; }
+  if (server && server !== D.version.app) {
+    for (const k of await caches.keys()) if (k.startsWith("shell-")) await caches.delete(k); // never the map packs
+    location.reload(); return "updating";
+  }
+  return "current";
+}
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").then((reg) => {
     reg.addEventListener("updatefound", () => {
