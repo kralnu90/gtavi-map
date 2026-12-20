@@ -7,6 +7,11 @@ import { installPrompt, isInstalled, promptInstall, getLatest } from "./main.js"
 import { packIndex, installed, download, stop, remove, storageInfo, requestPersist, mb, isRunning, updatesAvailable } from "./offline.js";
 
 export const CHANGES = [
+  { v: "0.1.4", date: "20 Dec 2026", items: [
+    "Share a Pin: every marker, building, your own pins and any spot you long-press now has a Share button. It sends a link; when a friend opens it, the map flies there and shows the pin with a pulsing ring.",
+    "The place travels inside the link itself — no accounts, no server. For your own pins you choose whether your note goes in.",
+    "Got a link? Save it to your pins, add it to a list, or dismiss it. Nothing on your map, progress or settings changes unless you tap a button.",
+  ]},
   { v: "0.1.3", date: "19 Dec 2026", items: [
     "Much faster map, especially offline: map squares now load from your downloaded packs in a few milliseconds instead of a third of a second each.",
     "The app itself starts faster too.",

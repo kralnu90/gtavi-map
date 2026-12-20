@@ -3,6 +3,7 @@
 // origin so the service worker can answer offline.
 import { D, toLL, fromLL } from "./data.js";
 import { S, settings } from "./store.js";
+import { addShareLayers, redrawShared } from "./share.js";
 
 export let map;
 const BASE = location.href.replace(/[#?].*$/, "").replace(/[^/]*$/, "");
@@ -108,7 +109,7 @@ function twoFingerTapZoomOut() {
 export function setStyle(name) {
   const c = map.getCenter(), z = map.getZoom();
   map.setStyle(style(name), { diff: false });
-  map.once("styledata", () => { addImages(); addLayers(); map.jumpTo({ center: c, zoom: z }); refreshAll(); });
+  map.once("styledata", () => { addImages(); addLayers(); map.jumpTo({ center: c, zoom: z }); refreshAll(); redrawShared(); });
 }
 export function setRasterMax(max) {
   if (max === rasterMax) return;
@@ -185,6 +186,8 @@ function addLayers() {
   map.addLayer({ id: "sel-name", type: "symbol", source: "sel",
     layout: { "text-field": ["get", "n"], "text-font": ["Open Sans Bold"], "text-size": 15, "text-offset": [0, 2.2], "text-anchor": "top", "text-max-width": 12 },
     paint: { "text-color": "#fff", "text-halo-color": "#000", "text-halo-width": 2 } });
+  // ---- Share a Pin: temporary reveal of a shared item (ignores filters; never changes settings)
+  addShareLayers(map, s.markerSize);
   // ---- labels
   map.addSource("labels", { type: "geojson", data: labelFC() });
   map.addLayer({ id: "labels", type: "symbol", source: "labels", maxzoom: 7.2,

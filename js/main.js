@@ -4,6 +4,7 @@ import { initMap, map, refreshAll, refreshMarkers, refreshBuildings, refreshDisp
 import { openPage, closeAll, esc, h, toast, onSheet, isOpen, topKey, rerender } from "./ui.js";
 import { enabled, invalidateCounts } from "./filters.js";
 import { openMarker, openBuilding, nearestGoodies } from "./details.js";
+import { shareButton, shareSpot, receiveFromHash } from "./share.js";
 
 const tabs = document.querySelectorAll("#tabs button");
 function setTab(name) { tabs.forEach((b) => b.classList.toggle("on", b.dataset.tab === name)); }
@@ -17,10 +18,14 @@ async function boot() {
     refreshAll(enabled());
     loadBuildingMeta().then(refreshBuildingTicks);
     if (S().custom.length) import("./mine.js").then((m) => m.renderCustomMarkers());
-    const sel = settings().restore && S().view?.sel;
-    if (sel && D.byId.has(sel)) openMarker(D.byId.get(sel), { fly: false, state: "peek" });
-    whatsNew();
+    receiveFromHash().then((shared) => {
+      if (shared) return; // a shared pin takes the screen; What's New waits for the next visit
+      const sel = settings().restore && S().view?.sel;
+      if (sel && D.byId.has(sel)) openMarker(D.byId.get(sel), { fly: false, state: "peek" });
+      whatsNew();
+    }).catch((e) => console.error("share link", e));
   });
+  window.addEventListener("hashchange", () => { if (map?.loaded()) receiveFromHash(); });
   wireMap();
   initOffline();
   onStore((what) => {
@@ -73,7 +78,9 @@ function offlineBadge() { document.getElementById("offlineBadge").hidden = navig
 function longPress(ll) {
   const [x, y] = fromLL(ll.lng, ll.lat);
   openPage({ title: "This spot", state: "peek", render: (el) => {
-    el.append(h(`<div class="row grow"><button class="btn primary" id="lpAdd">📌 Add my marker here</button><button class="btn" id="lpNear">💎 Nearest goodies</button></div>`));
+    el.append(h(`<div class="row grow"><button class="btn primary" id="lpAdd">📌 Add my marker here</button><button class="btn" id="lpNear">💎 Nearest goodies</button></div>
+      <div class="row grow" style="margin-top:10px">${shareButton("lpShare")}</div>`));
+    el.querySelector("#lpShare").onclick = () => shareSpot(x, y);
     el.querySelector("#lpAdd").onclick = () => import("./mine.js").then((m) => m.addCustomAt(x, y));
     el.querySelector("#lpNear").onclick = () => nearestGoodies(x, y);
   } });

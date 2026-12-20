@@ -4,6 +4,7 @@ import { S, save, emit, uid, exportBackup, diffBackup, applyBackup, on as onStor
 import { openPage, esc, h, toast, promptBox, rerender, confirmBox, modal } from "./ui.js";
 import { map, flyTo, drawRoute, centreUnits } from "./map.js";
 import { openMarker, openBuildingById, markerList } from "./details.js";
+import { shareButton, shareCustom, PIN_ICONS } from "./share.js";
 
 export function open() { openPage({ title: "⭐ Mine", state: "half", root: true, key: "mine", render }); }
 
@@ -48,11 +49,13 @@ export async function addCustomAt(x, y) {
   const c = { id: "c-" + uid(), name: name || "My spot", note: "", icon: "📌", colour: "#ffb703", size: 1, x, y };
   S().custom.push(c); save(); emit("custom"); toast("Marker added — drag it to fine-tune");
 }
-const ICONS = ["📌", "⭐", "💰", "🔫", "🚗", "🏠", "❗", "🎯", "🍔", "💎", "🐊", "📦"];
+const ICONS = PIN_ICONS.slice(0, 12);
 const COLOURS = ["#ffb703", "#ff5a5f", "#5b8cff", "#3ccf7a", "#c77dff", "#ffffff"];
 function editCustom(c) {
   openPage({ title: `${c.icon} ${c.name}`, state: "half", key: "c:" + c.id, render: (el) => {
     el.append(h(`<div class="stack">
+      ${c.shared ? `<p class="muted">🔗 Saved from a shared link.</p>` : ""}
+      <div class="row grow">${shareButton("cShare")}</div>
       <label>Name<input type="text" id="cn" value="${esc(c.name)}"></label>
       <label>Note<textarea id="cnote">${esc(c.note || "")}</textarea></label>
       <div><b>Icon</b><div class="chips">${ICONS.map((i) => `<button class="chip ${c.icon === i ? "on" : ""}" data-i="${i}">${i}</button>`).join("")}</div></div>
@@ -65,6 +68,7 @@ function editCustom(c) {
     el.querySelectorAll("[data-c]").forEach((b) => (b.onclick = () => { c.colour = b.dataset.c; el.querySelectorAll("[data-c]").forEach((x) => x.classList.toggle("on", x === b)); }));
     el.querySelector("#cSave").onclick = () => { c.name = el.querySelector("#cn").value || c.name; c.note = el.querySelector("#cnote").value; c.size = +el.querySelector("#cs").value; save(); emit("custom"); toast("Saved"); };
     el.querySelector("#cFly").onclick = () => flyTo(c.x, c.y, 8);
+    el.querySelector("#cShare").onclick = () => shareCustom(c);
     el.querySelector("#cList").onclick = () => import("./details.js").then((d) => d.addToList(c.id));
     el.querySelector("#cDel").onclick = async () => { if (await confirmBox(`Delete “${c.name}”?`, "Delete", true)) { S().custom = S().custom.filter((x) => x !== c); save(); emit("custom"); history.back(); } };
   } });
