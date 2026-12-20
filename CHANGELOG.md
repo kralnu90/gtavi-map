@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5 — 20 Dec 2026
+- **Quests & side jobs** group: Side missions (9), Vehicle requests (28), Bret's target decks (15), Wyman's car parts (15), from Open GTA 6 Map @c606337 (CC BY 4.0) via `tools/add_quests.py`. 16 are new pins; 51 were re-filed from Other / Standout vehicles / Hunting with the same ids, so existing ticks are kept.
+- Quest cards: "📜 Quest" badge, Mark done / ✓ Done. With spoilers on None, the description (which can name chapters and missions) is folded behind a tap. Shared quest pins open in the "tap to reveal" state on None.
+- Goodies: 📜 Quests preset. 100% page: Quests & side jobs section. Bret's target decks count toward 100% (as upstream marks them), so the completion total rises by 15.
+- `tests/quest.test.js` (7 checks).
+
 ## 0.1.4 — 20 Dec 2026
 - **Share a Pin.** A Share button (share icon + "Share") on every marker card, building card, custom-pin card and the long-press "This spot" card. Uses the phone's share sheet; falls back to copying the link ("Link copied"), then to a selectable link box.
 - The place travels inside the link's `#` fragment (never sent to the server). No accounts, backend or tracking. See NOTES.md → "Share links" for the exact format.

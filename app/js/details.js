@@ -34,16 +34,21 @@ function renderMarker(el, m) {
   const [gx, gy] = toGame(m.x, m.y);
   const found = !!st.found[m.id], fav = !!st.fav[m.id], note = st.notes[m.id];
   const district = m.dist || m.a || districtAt(m.x, m.y) || "—";
+  const quest = k.group === "quests", veil = m.d && (k.spoiler || 0) > (st.settings.spoiler || 0);
+  const [DONE, MARK] = quest ? ["✓ Done", "Mark done"] : ["✓ Found", "Mark found"];
   const frag = h(`
   <div class="stack">
     <div><span class="badge">${esc(k.name || m.k)}</span>${m.t && m.t !== k.name ? `<span class="badge">${esc(m.t)}</span>` : ""}
       ${m.ue ? `<span class="badge amber">Ultimate Edition only</span>` : ""}${m.k === "event" ? `<span class="badge red">Approximate trigger area</span>` : ""}
-      ${found ? `<span class="badge green">Found ✓</span>` : ""}</div>
+      ${quest ? `<span class="badge amber">📜 Quest</span>` : ""}${found ? `<span class="badge green">${quest ? "Done" : "Found"} ✓</span>` : ""}</div>
     <div class="row grow">
-      ${k.trackable ? `<button class="btn ${found ? "on" : "primary"}" id="mFound">${found ? "✓ Found" : "Mark found"}</button>` : ""}
+      ${k.trackable ? `<button class="btn ${found ? "on" : "primary"}" id="mFound">${found ? DONE : MARK}</button>` : ""}
       <button class="btn ${fav ? "on" : ""}" id="mFav">${fav ? "★ Favourite" : "☆ Favourite"}</button>
     </div>
-    ${m.d ? `<div class="card big">${esc(m.d)}</div>` : `<div class="muted">No description in the source data.</div>`}
+    ${!m.d ? `<div class="muted">No description in the source data.</div>`
+      : veil ? `<details class="spoil card"><summary>Details may name story chapters, characters or missions — tap to reveal</summary><p class="big">${esc(m.d)}</p></details>`
+      : `<div class="card big">${esc(m.d)}</div>`}
+    ${quest ? `<div class="muted" style="font-size:.85rem">Quest pins mark where it starts or where the item is, as reported by players. Unlock order and steps come from the source text.</div>` : ""}
     ${m.k === "event" ? `<div class="flagbox">Random events have no fixed marker in the game. This pin is one player's report of where it started — listen for it nearby, it may trigger elsewhere.</div>` : ""}
     ${note ? `<div class="card"><b>My note:</b> ${esc(note)}</div>` : ""}
     <dl class="kv"><dt>District</dt><dd>${esc(district)}</dd>${m.a && m.a !== district ? `<dt>Area</dt><dd>${esc(m.a)}</dd>` : ""}
@@ -65,7 +70,7 @@ function renderMarker(el, m) {
   el.append(frag);
   el.querySelector("#mFound")?.addEventListener("click", () => {
     const now = toggleFlag("found", m.id);
-    toast(now ? `Found: ${m.n}` : `Unmarked: ${m.n}`, now ? { label: "Undo", run: () => toggleFlag("found", m.id, false) } : null);
+    toast(now ? `${quest ? "Done" : "Found"}: ${m.n}` : `Unmarked: ${m.n}`, now ? { label: "Undo", run: () => toggleFlag("found", m.id, false) } : null);
     rerender();
   });
   el.querySelector("#mFav").onclick = () => { toggleFlag("fav", m.id); rerender(); };

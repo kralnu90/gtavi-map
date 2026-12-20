@@ -20,6 +20,8 @@ export const showAll = () => setEnabled(new Set(Object.keys(D.kinds)));
 export const hideAll = () => setEnabled(new Set());
 export const applyGoodies = () => setEnabled(new Set(goodiesKinds()));
 export const applyCompletion = () => setEnabled(new Set(completionKinds()));
+export const questKinds = () => Object.values(D.kinds).filter((k) => k.group === "quests").map((k) => k.key);
+export const applyQuests = () => setEnabled(new Set(questKinds()));
 
 export function counts(kind) {
   const found = S().found; let f = 0, t = 0;

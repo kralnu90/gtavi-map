@@ -10,7 +10,7 @@ Data built and checked on **18 December 2026**. Every count below comes from the
 
 | # | Source | What we use | Licence | Version used |
 |---|---|---|---|---|
-| A | **Open GTA 6 Map** — github.com/fbritoferreira/gta6 | Night and Day base-map tiles; `locations.json` (markers); `places.json`; `categories.json`; `districts.json`/`labels.json`; `rails.json` | **CC BY 4.0** for data, tiles and original material. Its icons are Lucide (ISC), but **we don't use them**. | commit `07b5852` (18 Dec 2026) |
+| A | **Open GTA 6 Map** — github.com/fbritoferreira/gta6 | Night and Day base-map tiles; `locations.json` (markers); `places.json`; `categories.json`; `districts.json`/`labels.json`; `rails.json` | **CC BY 4.0** for data, tiles and original material. Its icons are Lucide (ISC), but **we don't use them**. | commit `07b5852` (18 Dec 2026); quest categories from commit `c606337` (20 Dec 2026) |
 | B | **GTADB** — github.com/rolux/gtadb.org (map.gtadb.org) | `map/data/*/landmarks.json` (names, game coordinates, tags such as ENTERABLE); **read-only** pixel sampling of its `day` z6 map tiles to measure building shade | **CC BY 4.0** for data and images; MIT for code (no GTADB code is used) | commit `c3fe4f1` |
 | C | Public guide pages (see §6) | Facts cross-checked for the flash cards. **No text was copied**: every card is rewritten in our own words, and each card lists its sources and check date. | Facts only, no copyrighted text | read 16–18 Dec 2026 |
 | D | MapLibre GL JS 5.24.2 | Map renderer (vendored in `app/vendor/`) | BSD-3-Clause (`app/vendor/MAPLIBRE-LICENSE.txt`) | 5.24.2 |
@@ -30,6 +30,9 @@ Data built and checked on **18 December 2026**. Every count below comes from the
 - Marker **screenshots** from OG6 are **not bundled** (they're in-game captures).
 
 ---
+
+### Quests & side jobs (v0.1.5)
+`tools/add_quests.py` files Open GTA 6 Map's quest-type locations into an app group, from commit `c606337`: Side Mission → Side missions (9), Vehicle request → Vehicle requests (28), Target deck → Bret's target decks (15, a 100% category upstream), Wyman Car → Wyman's car parts (15). 51 were already in the app under Other / Standout vehicles / Hunting and were only re-filed (ids unchanged, so ticks carry over); 16 are newer than the main snapshot and were added (3 side missions, 13 target decks; marked `q` in markers.json). Text is the source's wording (CC BY 4.0). This is not a complete list of the game's quests: only what the source has located. Story missions are not in any open dataset we use, so none are shown. Everything else is still from `07b5852`.
 
 ## 2. Counts before and after cleaning
 

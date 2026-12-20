@@ -175,6 +175,7 @@ async function spoilerHidden(p, real) {
   if (p.t !== "m" || !real) return false;
   const lvl = S().settings.spoiler || 0;
   if (D.kinds[real.k]?.group === "secrets") return lvl < 1;           // secrets & easter eggs count as light spoilers
+  if ((D.kinds[real.k]?.spoiler || 0) > lvl) return true;              // quests (they name chapters and missions)
   if (real.k === "event") {                                            // random events: use the flash card's spoiler level
     try { const card = (await loadDeck("events")).find((c) => (c.mapPins || []).includes(real.id)); return (card?.spoiler ?? 0) > lvl; } catch { return false; }
   }

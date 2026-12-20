@@ -44,3 +44,6 @@ Format, version 1 — everything is in the URL fragment (after `#`), which brows
 - Code: `app/js/share.js`; tests: `tests/share.test.js` (brief tests 1-15, 17).
 - Spoilers: markers have no spoiler field, so "would be hidden as a spoiler" is defined as: Secrets & easter eggs group (light spoiler) and random events whose flash card has a spoiler level above the setting.
 - Not verified: whether Android opens the installed app (rather than Chrome) when a link is tapped in a chat app. Either way the link works in Chrome.
+
+## Quests (v0.1.5)
+Quest pins come only from Open GTA 6 Map's located quest types (see DATA_SOURCES.md). No story missions: no open, reusable source has them, and guide sites are off-limits. To refresh: clone fbritoferreira/gta6, run `python3 tools/add_quests.py <clone> app/data`, bump version.json/sw.js, run tests. Kinds in group "quests" carry `spoiler: 1`; the marker card folds the description when the spoiler setting is lower.
