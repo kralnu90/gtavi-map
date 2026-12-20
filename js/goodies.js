@@ -20,6 +20,7 @@ function render(el) {
     </div>
     <div class="chips" style="margin-top:8px">
       <button class="chip" id="pComp">💯 100% items</button>
+      <button class="chip" id="pQuest">📜 Quests</button>
       ${st.presets.map((p) => `<button class="chip" data-preset="${p.id}">⭐ ${esc(p.name)}</button>`).join("")}
       <button class="chip" id="pSave">＋ Save current as preset</button>
       ${st.presets.length ? `<button class="chip" id="pManage">Manage presets</button>` : ""}
@@ -56,6 +57,7 @@ function render(el) {
   el.querySelector("#pAll").onclick = () => { F.showAll(); rerender(); };
   el.querySelector("#pNone").onclick = () => { F.hideAll(); rerender(); };
   el.querySelector("#pComp").onclick = () => { F.applyCompletion(); toast("Showing 100% completion items"); rerender(); };
+  el.querySelector("#pQuest").onclick = () => { F.applyQuests(); toast("Showing quests & side jobs"); rerender(); };
   el.querySelector("#inView").onclick = inView;
   el.querySelector("#pSave").onclick = async () => {
     const name = await promptBox("Preset name", "My filter"); if (!name) return;

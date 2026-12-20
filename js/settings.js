@@ -7,6 +7,12 @@ import { installPrompt, isInstalled, promptInstall, getLatest } from "./main.js"
 import { packIndex, installed, download, stop, remove, storageInfo, requestPersist, mb, isRunning, updatesAvailable } from "./offline.js";
 
 export const CHANGES = [
+  { v: "0.1.5", date: "20 Dec 2026", items: [
+    "New Quests & side jobs group: side missions, vehicle requests, Bret's target decks and Wyman's car parts, with a 📜 Quests button in Goodies.",
+    "Quest pins have Mark done, and a Quests & side jobs section on the 100% page. Bret's target decks count toward 100%, as in the source.",
+    "16 newly located quest pins (3 side missions, 13 target decks). Vehicle requests and Wyman's parts moved out of Standout vehicles and Other — anything you'd ticked stays ticked.",
+    "With spoilers set to None, quest details (which can name chapters and missions) stay folded until you tap them.",
+  ]},
   { v: "0.1.4", date: "20 Dec 2026", items: [
     "Share a Pin: every marker, building, your own pins and any spot you long-press now has a Share button. It sends a link; when a friend opens it, the map flies there and shows the pin with a pulsing ring.",
     "The place travels inside the link itself — no accounts, no server. For your own pins you choose whether your note goes in.",
