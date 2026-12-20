@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.4 — 20 Dec 2026
+- **Share a Pin.** A Share button (share icon + "Share") on every marker card, building card, custom-pin card and the long-press "This spot" card. Uses the phone's share sheet; falls back to copying the link ("Link copied"), then to a selectable link box.
+- The place travels inside the link's `#` fragment (never sent to the server). No accounts, backend or tracking. See NOTES.md → "Share links" for the exact format.
+- Custom pins: Kris is told what the link contains and chooses whether his note goes in (off by default).
+- Receiving: the map flies to the place, shows a pulsing pink "SHARED" pin and opens a "Shared with you" card (name, category, district, honest building status, included note). The real item is revealed even if filters/hide-found would hide it, without changing settings. Save to my pins (asks before a duplicate), Add to a list, Dismiss, or open the full card.
+- Spoiler setting "None": secrets/easter eggs and story-linked random events open as "Shared pin — tap to reveal details".
+- Damaged, oversized, tampered, newer-version and unknown-id links show a friendly message; unknown ids fall back to the shared position and name.
+- Fix: a pin saved from a link now appears on the map straight away (first personal pin).
+
 ## 0.1.3 — 19 Dec 2026
 - Speed fix (reported by Kris: slow, especially offline). The service worker looked up every tile and app file with `caches.match(..., { ignoreSearch: true })`, which makes Chrome scan every entry of every cache (≈13,700 tiles with two packs) instead of using its index. Tiles now use an exact lookup; app files are looked up in the small app cache only.
 - Measured offline on an emulated Pixel 7 at 4× CPU slowdown with Compact + Detailed packs: tile median 327 ms → 4.7 ms (p95 7 s → 43 ms); startup 9.6 s → 3.2 s; jumping around the map 5–9 s → 1.2–2 s.

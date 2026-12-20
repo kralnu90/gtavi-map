@@ -4,6 +4,7 @@ import { S, toggleFlag, set, save, emit, uid } from "./store.js";
 import { openPage, esc, h, toast, promptBox, modal, rerender } from "./ui.js";
 import { flyTo, select, highlight, map, centreUnits } from "./map.js";
 import { enabled } from "./filters.js";
+import { shareButton, shareMarker, shareBuilding } from "./share.js";
 
 const CONF = { community: "Community-reported (Open GTA 6 Map)", unrated: "Not rated by source" };
 const SRCNAME = { "og6-loc": "Open GTA 6 Map — locations.json", "og6-place": "Open GTA 6 Map — places.json (from GTADB landmarks)" };
@@ -48,6 +49,7 @@ function renderMarker(el, m) {
     <dl class="kv"><dt>District</dt><dd>${esc(district)}</dd>${m.a && m.a !== district ? `<dt>Area</dt><dd>${esc(m.a)}</dd>` : ""}
       <dt>Coordinates</dt><dd>${gx}, ${gy} <span class="muted">(game units)</span></dd></dl>
     <div id="relCard"></div>
+    <div class="row grow">${shareButton("mShare")}</div>
     <div class="row grow">
       <button class="btn" id="mNote">📝 ${note ? "Edit note" : "Add note"}</button>
       <button class="btn" id="mList">➕ Add to list</button>
@@ -69,6 +71,7 @@ function renderMarker(el, m) {
   el.querySelector("#mFav").onclick = () => { toggleFlag("fav", m.id); rerender(); };
   el.querySelector("#mNote").onclick = async () => { const v = await promptBox("Note for " + m.n, note || "", true); if (v != null) { v.trim() ? (st.notes[m.id] = v.trim()) : delete st.notes[m.id]; save(); emit("notes"); rerender(); } };
   el.querySelector("#mList").onclick = () => addToList(m.id);
+  el.querySelector("#mShare").onclick = () => shareMarker(m);
   el.querySelector("#mNext").onclick = () => nextNearby(m);
   el.querySelector("#mGood").onclick = () => nearestGoodies(m.x, m.y);
   el.querySelector("#mBld")?.addEventListener("click", () => openBuildingById(m.b));
@@ -181,6 +184,7 @@ function showBuilding(id, b, cx, cy) {
         <dt>Type</dt><dd>${esc(TYPE_TXT[b.type] || b.type || "Building")}</dd>
         <dt>District</dt><dd>${esc(b.district || districtAt(cx, cy) || "—")}</dd>
         <dt>How in</dt><dd>${b.status === "confirmed" || b.status === "reported" ? "Not recorded in open data — look for the door with Focus (L3 + R3) and the white line on the minimap. Access may be only a garage, lobby or corridor." : "—"}</dd></dl>
+      <div class="row grow">${shareButton("bShare")}</div>
       <div class="row grow">
         <button class="btn ${visited ? "on" : ""}" id="bVis">${visited ? "✓ Visited" : "Mark visited"}</button>
         <button class="btn ${looted ? "on" : ""}" id="bLoot">${looted ? "✓ Looted" : "Mark looted"}</button>
@@ -202,6 +206,7 @@ function showBuilding(id, b, cx, cy) {
     el.querySelector("#bLoot").onclick = () => flag("looted");
     el.querySelector("#bNote").onclick = async () => { const v = await promptBox("Note for " + name, note || "", true); if (v != null) { v.trim() ? (st.notes[id] = v.trim()) : delete st.notes[id]; save(); emit("notes"); rerender(); } };
     el.querySelector("#bList").onclick = () => addToList(id);
+    el.querySelector("#bShare").onclick = () => shareBuilding(id, name, cx, cy);
     el.querySelector("#bNear").onclick = () => nearestGoodies(cx, cy);
   } });
 }

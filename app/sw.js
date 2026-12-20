@@ -1,6 +1,6 @@
 // Service worker: app shell + data precached at install (so it all works offline once
 // installed); map tiles come from the separately downloaded pack caches (pack-*).
-const VER = "0.1.3";
+const VER = "0.1.4";
 const SHELL = "shell-" + VER;
 const FILES = [
 "./",
@@ -20,6 +20,7 @@ const FILES = [
 "js/mine.js",
 "js/offline.js",
 "js/settings.js",
+"js/share.js",
 "js/store.js",
 "js/ui.js",
 "icons/icon-192.png",
