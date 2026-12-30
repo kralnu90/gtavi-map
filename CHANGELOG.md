@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.6 — 30 Dec 2026
+- **⭐ Permanent upgrades deck** (Cards tab): 44 cards in five sections with "done / total" each: Character upgrades 12, Weapons and gear 18, Vehicles 7, Properties and business income 5, Activities with permanent rewards 10 (some cards sit in two sections). Each card: character (letter icon + label, never colour alone), numbered unlock steps, benefit/payout (exact figures only where a source gives them, flagged when one source), requirements, missable badge, confidence (confirmed / reported / disputed) with linked sources, Show on map, Done tick. Filters: Jason / Lucia / Both, payout highest first, not done yet, missable only.
+- **Traffic-light missables** on map pins, cards, lists and the marker card: 🔴 missable forever (pulsing red ring + "MISSABLE" label; steady ring with reduced motion), 🟠 missable for now (dashed orange ring + "FOR NOW"; badge gives the window), 🟢 always available (no badge). Legend rows explain all three. "Missables only" switch in the legend and Quick layers (overrides the category filter while on, never changes it).
+- **Story-progress guard**: "📖 Where am I in the story?" (next mission not started, saved locally). Warnings such as "⚠️ Before you start “Tourist Trap”: 7 missables expire — 1 upgrade, 2 clothing items, …" with each item's character, reward, steps, Show on map and Done tick; done items drop out. "I've started it" asks first when something would expire. Spoiler-light (default on) hides item names until tapped and names only missions Kris has reached.
+- **⚠️ Missables checklist**: all 47 missables in story order, grouped by point of no return, "Missables secured: X of Y". Summary card on Goodies and 100%.
+- Show on map: the item's pin(s) are shown for now even if filters or Hide found would hide them; a pill and toast clear it. Settings don't change.
+- Ticks (`upg`) and story position are in backups (merge and replace) and Reset progress.
+- Data: `tools/build_upgrades.py` → `data/upgrades.json` (57 items) + `data/story.json` (36 story checkpoints). Pins link only to existing Open GTA 6 Map markers; 15 items have no verified map spot and say so.
+- Fix: missable rings and the shared pin no longer override MapLibre's absolute marker positioning (several HTML markers stacked below their pins).
+- `tests/upgrades.test.js` (36 checks). `tests/acceptance.test.js`: the "Only" step now clicks the category Only button explicitly (the new "Missables only" chip matched the old loose selector first).
+
 ## 0.1.5 — 20 Dec 2026
 - **Quests & side jobs** group: Side missions (9), Vehicle requests (28), Bret's target decks (15), Wyman's car parts (15), from Open GTA 6 Map @c606337 (CC BY 4.0) via `tools/add_quests.py`. 16 are new pins; 51 were re-filed from Other / Standout vehicles / Hunting with the same ids, so existing ticks are kept.
 - Quest cards: "📜 Quest" badge, Mark done / ✓ Done. With spoilers on None, the description (which can name chapters and missions) is folded behind a tap. Shared quest pins open in the "tap to reveal" state on None.

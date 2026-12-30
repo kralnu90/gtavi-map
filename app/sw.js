@@ -1,6 +1,6 @@
 // Service worker: app shell + data precached at install (so it all works offline once
 // installed); map tiles come from the separately downloaded pack caches (pack-*).
-const VER = "0.1.5";
+const VER = "0.1.6";
 const SHELL = "shell-" + VER;
 const FILES = [
 "./",
@@ -23,6 +23,7 @@ const FILES = [
 "js/share.js",
 "js/store.js",
 "js/ui.js",
+"js/upgrades.js",
 "icons/icon-192.png",
 "icons/icon-512.png",
 "icons/icon-maskable-512.png",
@@ -33,6 +34,8 @@ const FILES = [
 "data/rails.json",
 "data/stats.json",
 "data/version.json",
+"data/upgrades.json",
+"data/story.json",
 "data/cards/cheats.json",
 "data/cards/events.json",
 "data/cards/tips.json",

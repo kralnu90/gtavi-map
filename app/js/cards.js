@@ -16,7 +16,14 @@ export async function open() {
   await Promise.all(DECKS.map((d) => loadDeck(d.id)));
   openPage({ title: "🃏 Flash cards", state: "full", root: true, key: "cards", render: (el) => {
     const st = S();
-    el.append(h(`<p class="muted">Spoiler level: <b>${SPOIL[st.settings.spoiler]}</b> (change in Settings). Every card shows its sources and confidence on the back.</p>`));
+    el.append(h(`<p class="muted">Spoiler level: <b>${SPOIL[st.settings.spoiler]}</b> (change in Settings). Every card shows its sources and confidence on the back.</p>
+      <div class="sec-grid" style="margin-bottom:6px"><button class="sec-tile" id="oUpg"><span class="si">⭐</span><span class="sn">Permanent upgrades</span><span class="sp">Stats, guns, cars, cash</span></button>
+      <button class="sec-tile" id="oMiss"><span class="si">⚠️</span><span class="sn">Missables checklist</span><span class="sp">In story order</span></button>
+      <button class="sec-tile" id="oStory"><span class="si">📖</span><span class="sn">Where am I in the story?</span><span class="sp">Warnings before you miss out</span></button></div>`));
+    const U = () => import("./upgrades.js");
+    el.querySelector("#oUpg").onclick = () => U().then((u) => u.openDeck());
+    el.querySelector("#oMiss").onclick = () => U().then((u) => u.openChecklist());
+    el.querySelector("#oStory").onclick = () => U().then((u) => u.openStory());
     for (const d of DECKS) {
       const cards = D.cards[d.id].filter((c) => c.kind !== "info");
       const know = cards.filter((c) => st.cards[c.id]?.know === true).length;

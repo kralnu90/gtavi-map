@@ -7,6 +7,7 @@ import { openMarker, openBuilding, nearestGoodies } from "./details.js";
 import { shareButton, shareSpot, receiveFromHash } from "./share.js";
 
 const tabs = document.querySelectorAll("#tabs button");
+let missNudge = null;
 function setTab(name) { tabs.forEach((b) => b.classList.toggle("on", b.dataset.tab === name)); }
 
 async function boot() {
@@ -17,19 +18,21 @@ async function boot() {
   initMap(() => {
     refreshAll(enabled());
     loadBuildingMeta().then(refreshBuildingTicks);
+    import("./upgrades.js").then(async (u) => { await u.loadUpgrades(); u.initMapHooks(); refreshMarkers(enabled()); missNudge = u.bootNudge; })
+      .catch((e) => console.error("upgrades", e));
     if (S().custom.length) import("./mine.js").then((m) => m.renderCustomMarkers());
     receiveFromHash().then((shared) => {
       if (shared) return; // a shared pin takes the screen; What's New waits for the next visit
       const sel = settings().restore && S().view?.sel;
       if (sel && D.byId.has(sel)) openMarker(D.byId.get(sel), { fly: false, state: "peek" });
-      whatsNew();
+      whatsNew().then((shown) => { if (!shown) setTimeout(() => missNudge?.(), 1500); });
     }).catch((e) => console.error("share link", e));
   });
   window.addEventListener("hashchange", () => { if (map?.loaded()) receiveFromHash(); });
   wireMap();
   initOffline();
   onStore((what) => {
-    if (["found", "*", "filters"].includes(what)) { invalidateCounts(); refreshMarkers(enabled()); }
+    if (["found", "*", "filters", "upg", "story", "settings.missOnly"].includes(what)) { invalidateCounts(); refreshMarkers(enabled()); }
     if (what === "*") { refreshAll(enabled()); import("./mine.js").then((m) => m.renderCustomMarkers()); }
   });
 }
@@ -51,7 +54,7 @@ function wireMap() {
   });
   map.on("click", (e) => {
     const pad = 14, box = [[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]];
-    const pins = map.queryRenderedFeatures(box, { layers: ["pins"] });
+    const pins = map.queryRenderedFeatures(box, { layers: ["pins", "reveal"] });
     if (pins.length) {
       // nearest pin to the tap
       pins.sort((a, b) => { const pa = map.project(a.geometry.coordinates), pb = map.project(b.geometry.coordinates);
@@ -159,7 +162,14 @@ function legend() {
     <div class="legend-item"><span class="swatch" style="background:#1d7a46;border-radius:50%;width:30px;color:#fff;text-align:center">✓</span><div>Visited or looted by you (building fades a little, keeps its colour).</div></div>
     <div class="flagbox"><b>How the game shows it:</b> on the in-game pause map, guides report that darker blue-grey footprints usually have an interior and pale ones are scenery. This app recolours known access <b>red</b> so it pops. “Enterable” can mean just a garage, lobby, corridor or one shop floor, and some only open during a mission.</div>
     <p class="muted">Most closed/enterable readings are automated readings of that map shading from community map captures (GTADB) — reported, not tested in-game. Tap any building to see exactly why it has its colour.</p>
-    <h4>Markers</h4><p class="muted">Rings with emoji are markers; faded = found (Settings → Found markers). Numbered gold circles are clusters — tap to zoom in.</p>`));
+    <h4>Markers</h4><p class="muted">Rings with emoji are markers; faded = found (Settings → Found markers). Numbered gold circles are clusters — tap to zoom in.</p>
+    <h4>Missables</h4>
+    <div class="legend-item"><span class="lg-ring red"></span><div><b>🔴 Missable forever</b> — a pulsing red ring (steady if your phone asks for less motion) with the word <b>MISSABLE</b>. Once its window closes it's gone for this playthrough.</div></div>
+    <div class="legend-item"><span class="lg-ring orange"></span><div><b>🟠 Missable for now</b> — a dashed orange ring marked <b>FOR NOW</b>. It has a window (“Until …” or “From …”), but it comes back or has another copy later.</div></div>
+    <div class="legend-item"><span class="lg-ring none"></span><div><b>🟢 Always available</b> — no ring and no badge.</div></div>
+    <p class="muted">Rings show once you zoom in past the clusters, and disappear when you tick the item done. Windows follow your story position (Cards → Where am I in the story?).</p>
+    <label class="toggle">Show missables only <input type="checkbox" id="lgMiss" ${settings().missOnly ? "checked" : ""}></label>`));
+    el.querySelector("#lgMiss").onchange = (e) => import("./upgrades.js").then((u) => u.toggleMissOnly(e.target.checked));
   } });
 }
 
@@ -173,19 +183,21 @@ function quickLayers() {
       <label class="toggle">District labels <input type="checkbox" data-t="labels" ${s.labels ? "checked" : ""}></label>
       <label class="toggle">Enterable highlight (red) <input type="checkbox" data-t="enterHighlight" ${s.enterHighlight ? "checked" : ""}></label>
       <label class="toggle">Transit lines (railways) <input type="checkbox" data-t="rails" ${s.rails ? "checked" : ""}></label>
+      <label class="toggle">⚠️ Missables only <input type="checkbox" id="qlMiss" ${s.missOnly ? "checked" : ""}></label>
       <p class="muted">More in Settings. Transit stations are a marker category under Goodies → Transport.</p>`));
     el.querySelectorAll(".seg").forEach((sg) => sg.querySelectorAll("button").forEach((b) => (b.onclick = () => { set("settings." + sg.dataset.k, b.dataset.v); applySettings(); rerender(); })));
     el.querySelectorAll("[data-t]").forEach((c) => (c.onchange = () => { set("settings." + c.dataset.t, c.checked); applySettings(); }));
+    el.querySelector("#qlMiss").onchange = (e) => import("./upgrades.js").then((u) => u.toggleMissOnly(e.target.checked));
   } });
 }
 export function applySettings() { refreshAll(enabled()); }
 
 async function whatsNew() {
   const v = D.version.app;
-  if (S().seenVersion === v) return;
+  if (S().seenVersion === v) return false;
   S().seenVersion = v; save();
   const { showWhatsNew } = await import("./settings.js");
-  showWhatsNew();
+  showWhatsNew(); return true;
 }
 
 // service worker

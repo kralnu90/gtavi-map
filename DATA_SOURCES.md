@@ -34,6 +34,13 @@ Data built and checked on **18 December 2026**. Every count below comes from the
 ### Quests & side jobs (v0.1.5)
 `tools/add_quests.py` files Open GTA 6 Map's quest-type locations into an app group, from commit `c606337`: Side Mission → Side missions (9), Vehicle request → Vehicle requests (28), Target deck → Bret's target decks (15, a 100% category upstream), Wyman Car → Wyman's car parts (15). 51 were already in the app under Other / Standout vehicles / Hunting and were only re-filed (ids unchanged, so ticks carry over); 16 are newer than the main snapshot and were added (3 side missions, 13 target decks; marked `q` in markers.json). Text is the source's wording (CC BY 4.0). This is not a complete list of the game's quests: only what the source has located. Story missions are not in any open dataset we use, so none are shown. Everything else is still from `07b5852`.
 
+### Permanent upgrades & missables (v0.1.6)
+Facts read in late December 2026 (checked 30 Dec 2026) and rewritten in our own words; nothing copied or scraped, no screenshots. Sources read directly: Beebom (chapter 1–4 missables, permanent stat boosts, mission list), Game Rant (missables & points of no return; permanent stat upgrades), Stealthy Gaming (missables; stat boosts), VICE (stat boosts for both characters), Khel Now (permanent stat boosts), and Open GTA 6 Map's own marker text (CC BY 4.0). GTABase, PowerPyx and GameRiv were **not** visited; where Stealthy Gaming reports what they say, the card says "Stealthy Gaming reports …". Each item lists its sources and confidence in `data/upgrades.json` and on its card.
+
+57 items: 44 deck cards (12 character, 18 weapons & gear, 7 vehicles, 5 properties & income, 10 activities; some in two sections) and 13 checklist-only missables. Traffic lights: 41 red, 6 orange, 10 none. Confidence: 22 confirmed, 23 reported, 12 disputed. 42 items link to existing Open GTA 6 Map pins; 15 have no verified spot and show "No verified map spot".
+
+Left out on purpose: exact stat-boost amounts (no source has them), the Fountain of Youth (Game Rant: temporary), mini golf and the Vice-Dale hoop (single community notes about post-story access, too unclear), Randy's Chapter 4 wish-list cars and Eddie's NFT pitch (no reward), Kyle's and Yago's trophy-risk claims (noted on cards instead).
+
 ## 2. Counts before and after cleaning
 
 ### Markers

@@ -27,7 +27,8 @@ function render(el) {
     </div>
     <div class="row grow" style="margin:6px 0 4px"><button class="btn" id="inView">👁 List what's in view</button></div>
     <p class="muted">Goodies = collectibles, money & loot, secrets, standout vehicles, weapons, activities, crime/robbery jobs and random-event areas — no shops, food, transport or services. Counts are found / total in the bundled data.</p>
-    <div id="groups"></div>`));
+    <div id="miss"></div><div id="groups"></div>`));
+  import("./upgrades.js").then((u) => { const b = el.querySelector("#miss"); if (b && !b.childNodes.length) u.summaryCard(b); });
   const groups = el.querySelector("#groups");
   for (const g of D.groups) {
     const ks = g.kinds; const onN = ks.filter((k) => e.has(k)).length;

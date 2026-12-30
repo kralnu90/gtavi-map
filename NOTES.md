@@ -47,3 +47,12 @@ Format, version 1 — everything is in the URL fragment (after `#`), which brows
 
 ## Quests (v0.1.5)
 Quest pins come only from Open GTA 6 Map's located quest types (see DATA_SOURCES.md). No story missions: no open, reusable source has them, and guide sites are off-limits. To refresh: clone fbritoferreira/gta6, run `python3 tools/add_quests.py <clone> app/data`, bump version.json/sw.js, run tests. Kinds in group "quests" carry `spoiler: 1`; the marker card folds the description when the spoiler setting is lower.
+
+## Permanent upgrades & missables (v0.1.6)
+- Data lives in `tools/build_upgrades.py` (hand-written, our own wording, sources per item). Run `python3 tools/build_upgrades.py app/data`: it refuses to write if a pin, story point, source or section is unknown, if a "confirmed" item has fewer than two directly read outlets, or a disputed item has no note. Then bump version.json/sw.js and run `tests/upgrades.test.js`.
+- Confidence: confirmed = two independent outlets we read directly agree (Stealthy Gaming only counts when it credits someone other than Beebom for that fact); reported = one; disputed = they disagree (the card says how).
+- Traffic lights: `miss: "red"` gone for good after its window; `"orange"` limited window but a replacement or second copy exists; none = always available. Windows: `until` (expires when you start that story point), `during` (only inside that mission), `from` (unlocks after it), or free text `window`.
+- Story position (`S().story`) = the next story checkpoint not started yet. Not set = no "gone"/"locked" claims. Mission names and order: Beebom's mission list; points of no return: Game Rant, Beebom and Stealthy Gaming.
+- Map: rings are MapLibre HTML markers drawn only for pins currently on the map (hook from `refreshMarkers`), hidden below zoom 5.2 (clusters). Never give `.maplibregl-marker` elements `position: relative`.
+- Nothing here has been checked in-game by us or by Kris yet.
+- Known limits: no exact stat-boost amounts exist publicly, so none are shown; some windows are free text (timed jobs) and only join the story warning through their chapter's point of no return; mission list covers only the checkpoints that matter for missables.

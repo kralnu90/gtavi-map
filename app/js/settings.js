@@ -7,6 +7,15 @@ import { installPrompt, isInstalled, promptInstall, getLatest } from "./main.js"
 import { packIndex, installed, download, stop, remove, storageInfo, requestPersist, mb, isRunning, updatesAvailable } from "./offline.js";
 
 export const CHANGES = [
+  { v: "0.1.6", date: "30 Dec 2026", items: [
+    "New ⭐ Permanent upgrades deck (Cards tab): stat boosts, unique weapons and gear, free vehicles, garages and big cash jobs, in five sections with a progress count each. Every card says who gets it (Jason, Lucia or both), how to unlock it step by step, what it gives, its sources and whether that's confirmed, reported or disputed.",
+    "Sort by payout, show one character, show only what you haven't done or only missables. Tick cards done; ticks are saved on your phone and in backups.",
+    "“Show on map” lights up the spot for now, even if your filters or Hide found would hide it. Your settings don't change.",
+    "Missables now use traffic lights: 🔴 missable forever (pulsing red ring and a MISSABLE badge), 🟠 missable for now (badge says until or from when), 🟢 always available (no badge). There's a “Missables only” switch in the legend and Quick layers.",
+    "New 📖 Where am I in the story? Pick the next mission you haven't started and the app warns you before missables expire. Spoiler-light (on by default) hides item names until you tap them.",
+    "New ⚠️ Missables checklist: everything in story order, grouped by point of no return, with “Missables secured: X of Y”. It also shows on the Goodies and 100% pages.",
+    "A section with nothing verified would say so rather than be padded. Nothing here has been checked in-game by us: it all comes from public guides, cross-checked, with the sources on every card.",
+  ] },
   { v: "0.1.5", date: "20 Dec 2026", items: [
     "New Quests & side jobs group: side missions, vehicle requests, Bret's target decks and Wyman's car parts, with a 📜 Quests button in Goodies.",
     "Quest pins have Mark done, and a Quests & side jobs section on the 100% page. Bret's target decks count toward 100%, as in the source.",
@@ -118,6 +127,7 @@ function cardsPage() {
     const s = settings();
     el.append(h(`<h4>Spoiler level</h4>${seg("spoiler", [[0, "None"], [1, "Light"], [2, "Story"]], s)}
       <p class="muted">None hides cheat unlock details, mission names and event outcomes until you tap “Reveal”. Story shows everything.</p>
+      ${tog("spoilerLight", "Spoiler-light for missables and story warnings (names hidden until tapped)", s)}
       <h4>Controller buttons</h4>${seg("console", [["ps5", "PlayStation 5"], ["xbox", "Xbox Series"]], s)}`));
     wire(el);
   } });
@@ -257,7 +267,7 @@ function resetPage() {
     const acts = {
       settings: ["Reset all settings to default? Progress is kept.", resetSettings],
       cards: ["Forget which cards you know? Favourites are cleared too.", resetCards],
-      progress: ["Clear every found, visited and looted tick? Notes, markers and lists are kept.", resetProgress],
+      progress: ["Clear every found, visited and looted tick, upgrade and missable ticks, and your story position? Notes, markers and lists are kept.", resetProgress],
       all: ["Erase ALL your progress, notes, custom markers, lists, garage and settings? Make a backup first if unsure.", resetEverything],
     };
     el.querySelectorAll("[data-r]").forEach((b) => (b.onclick = async () => {

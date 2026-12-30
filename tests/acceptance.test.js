@@ -75,7 +75,7 @@ const R = []; const ok = (n, p, i = '') => { R.push([p ? 'PASS' : 'FAIL', n, Str
   const after = (await p.evaluate(async () => [...(await import('./js/filters.js')).enabled()])).length;
   ok('5 group toggle changes filter', after !== before, `${before}→${after}`);
   await p.locator('#groups .group-head, #groups [data-g]').first().click().catch(() => {}); await sleep(500);
-  const onlyBtn = p.locator('text=Only').first();
+  const onlyBtn = p.locator('#groups [data-only]').first(); // the category Only button (not the Missables only chip)
   if (await onlyBtn.count()) { await onlyBtn.click(); await sleep(500); const n = (await p.evaluate(async () => [...(await import('./js/filters.js')).enabled()])).length; ok('5 Only shows one category', n === 1, n); } else ok('5 Only button found', false);
   // saved preset
   p.once('dialog', d => d.accept('Test preset'));

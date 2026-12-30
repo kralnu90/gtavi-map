@@ -18,6 +18,8 @@ export const DEFAULT_SETTINGS = {
   console: "ps5",          // ps5 | xbox
   textScale: 1,
   sameDistrict: false,     // Next nearby within current district
+  spoilerLight: true,      // missables/story: hide item names until tapped, show only the mission names needed
+  missOnly: false,         // map: show missable pins only (category filters are kept, not changed)
 };
 
 export function blank() {
@@ -29,6 +31,8 @@ export function blank() {
     lists: [],             // {id,name,items:[{id,done}] , route?:bool}
     garage: {},            // markerId -> {owned,wanted,found,note}
     cards: {},             // cardId -> {know:bool|undefined, fav:bool}
+    upg: {},               // upgrade/missable item id -> time ticked done
+    story: null,           // story checkpoint id: the next mission not started yet
     presets: [],           // {id,name,kinds:[...]}
     filters: null,         // array of enabled kinds (null => Goodies default)
     view: null,            // {c:[x,y], z, sel}
@@ -99,7 +103,7 @@ export function diffBackup(b) {
   const d = b.data || {};
   const count = (o) => (o ? Object.keys(o).length : 0);
   const rows = [];
-  for (const k of ["found", "visited", "looted", "fav", "notes", "garage", "cards"]) rows.push([k, count(state[k]), count(d[k])]);
+  for (const k of ["found", "visited", "looted", "fav", "notes", "garage", "cards", "upg"]) rows.push([k, count(state[k]), count(d[k])]);
   for (const k of ["custom", "lists", "presets"]) rows.push([k, (state[k] || []).length, (d[k] || []).length]);
   return rows;
 }
@@ -112,7 +116,8 @@ export function applyBackup(b, mode) {
     const packs = state.packs;
     state = { ...blank(), ...d, settings: { ...DEFAULT_SETTINGS, ...(d.settings || {}) }, packs };
   } else {
-    for (const k of ["found", "visited", "looted", "fav", "notes", "garage", "cards"]) state[k] = { ...(state[k] || {}), ...(d[k] || {}) };
+    for (const k of ["found", "visited", "looted", "fav", "notes", "garage", "cards", "upg"]) state[k] = { ...(state[k] || {}), ...(d[k] || {}) };
+    if (!state.story && d.story) state.story = d.story;
     for (const k of ["custom", "lists", "presets"]) {
       const ids = new Set(state[k].map((x) => x.id));
       for (const x of d[k] || []) if (!ids.has(x.id)) state[k].push(x);
@@ -123,7 +128,7 @@ export function applyBackup(b, mode) {
 
 export function resetProgress() {
   safetyCopy("before reset progress");
-  state.found = {}; state.visited = {}; state.looted = {};
+  state.found = {}; state.visited = {}; state.looted = {}; state.upg = {}; state.story = null;
   save(true); emit("*");
 }
 export function resetCards() { safetyCopy("before reset cards"); state.cards = {}; save(true); emit("*"); }
