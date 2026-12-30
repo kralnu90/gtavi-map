@@ -109,7 +109,7 @@ function twoFingerTapZoomOut() {
 export function setStyle(name) {
   const c = map.getCenter(), z = map.getZoom();
   map.setStyle(style(name), { diff: false });
-  map.once("styledata", () => { addImages(); addLayers(); map.jumpTo({ center: c, zoom: z }); refreshAll(); redrawShared(); });
+  map.once("styledata", () => { addImages(); addLayers(); map.jumpTo({ center: c, zoom: z }); refreshAll(); redrawShared(); setReveal(revealPts); });
 }
 export function setRasterMax(max) {
   if (max === rasterMax) return;
@@ -186,6 +186,12 @@ function addLayers() {
   map.addLayer({ id: "sel-name", type: "symbol", source: "sel",
     layout: { "text-field": ["get", "n"], "text-font": ["Open Sans Bold"], "text-size": 15, "text-offset": [0, 2.2], "text-anchor": "top", "text-max-width": 12 },
     paint: { "text-color": "#fff", "text-halo-color": "#000", "text-halo-width": 2 } });
+  // ---- Show on map (upgrades/missables): temporary reveal that ignores filters and never changes settings
+  map.addSource("reveal", { type: "geojson", data: EMPTY });
+  map.addLayer({ id: "reveal-halo", type: "circle", source: "reveal",
+    paint: { "circle-radius": 24 * s.markerSize, "circle-color": "rgba(255,183,3,0.18)", "circle-stroke-color": "#ffb703", "circle-stroke-width": 3 } });
+  map.addLayer({ id: "reveal", type: "symbol", source: "reveal",
+    layout: { "icon-image": ["concat", "k-", ["get", "k"]], "icon-size": 0.95 * s.markerSize, "icon-allow-overlap": true, "icon-ignore-placement": true } });
   // ---- Share a Pin: temporary reveal of a shared item (ignores filters; never changes settings)
   addShareLayers(map, s.markerSize);
   // ---- labels
@@ -210,17 +216,32 @@ function labelFC() {
 }
 
 // ---------- refreshers (called when settings/progress/filters change)
+// Hooks set by upgrades.js (kept as callbacks so map.js has no import cycle):
+// markerFilter() -> Set of marker ids to show instead of the category filter (missables only), or null;
+// markerHook(drawnIds) runs after every redraw (missable rings follow the visible pins).
+let markerFilter = null, markerHook = null, revealPts = null;
+export const setMarkerFilter = (f) => { markerFilter = f; };
+export const setMarkerHook = (f) => { markerHook = f; };
+export function setReveal(points) {
+  revealPts = points?.length ? points : null;
+  map?.getSource("reveal")?.setData({ type: "FeatureCollection", features: (revealPts || []).map((m) => ({ type: "Feature", properties: { id: m.id, k: m.k }, geometry: { type: "Point", coordinates: toLL(m.x, m.y) } })) });
+  markerHook?.(revealPts ? new Set([...lastDrawn, ...revealPts.map((m) => m.id)]) : lastDrawn);
+}
+let lastDrawn = new Set();
 export function refreshMarkers(enabled) {
   if (!map?.getSource("markers")) return;
   const st = S(), mode = st.settings.foundMode;
-  const feats = [];
+  const feats = [], drawn = new Set(), only = markerFilter?.();
   for (const m of D.markers) {
-    if (!enabled.has(m.k)) continue;
+    if (only ? !only.has(m.id) : !enabled.has(m.k)) continue;
     const f = st.found[m.id] ? 1 : 0;
     if (f && mode === "hide") continue;
+    drawn.add(m.id);
     feats.push({ type: "Feature", properties: { id: m.id, k: m.k, n: m.n, f: mode === "dim" ? f : 0 }, geometry: { type: "Point", coordinates: toLL(m.x, m.y) } });
   }
   map.getSource("markers").setData({ type: "FeatureCollection", features: feats });
+  lastDrawn = drawn;
+  markerHook?.(revealPts ? new Set([...drawn, ...revealPts.map((m) => m.id)]) : drawn);
 }
 export function refreshBuildings() {
   if (!map?.getLayer("bld-fill")) return;

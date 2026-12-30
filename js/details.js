@@ -53,7 +53,7 @@ function renderMarker(el, m) {
     ${note ? `<div class="card"><b>My note:</b> ${esc(note)}</div>` : ""}
     <dl class="kv"><dt>District</dt><dd>${esc(district)}</dd>${m.a && m.a !== district ? `<dt>Area</dt><dd>${esc(m.a)}</dd>` : ""}
       <dt>Coordinates</dt><dd>${gx}, ${gy} <span class="muted">(game units)</span></dd></dl>
-    <div id="relCard"></div>
+    <div id="relUpg"></div><div id="relCard"></div>
     <div class="row grow">${shareButton("mShare")}</div>
     <div class="row grow">
       <button class="btn" id="mNote">📝 ${note ? "Edit note" : "Add note"}</button>
@@ -68,6 +68,7 @@ function renderMarker(el, m) {
       Text is the source's original wording (CC BY 4.0).</p>
   </div>`);
   el.append(frag);
+  import("./upgrades.js").then((u) => { const box = el.querySelector("#relUpg"); if (!box || !u.isReady()) return; box.innerHTML = u.markerInfo(m); u.wireMarkerInfo(box); });
   el.querySelector("#mFound")?.addEventListener("click", () => {
     const now = toggleFlag("found", m.id);
     toast(now ? `${quest ? "Done" : "Found"}: ${m.n}` : `Unmarked: ${m.n}`, now ? { label: "Undo", run: () => toggleFlag("found", m.id, false) } : null);

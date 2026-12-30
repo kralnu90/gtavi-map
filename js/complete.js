@@ -20,6 +20,7 @@ function render(el) {
   el.append(h(`
     <div class="card"><div class="row"><b style="flex:1;font-size:1.3rem">Completion items</b><b style="font-size:1.6rem;color:var(--accent)">${pct(cf, ct)}%</b></div>
       ${bar(cf, ct)}<p class="muted">${cf} of ${ct} — only the 100%-checklist categories that Open GTA 6 Map tracks (its list follows gta.wiki's “100% Completion” article). Story missions, challenges and anything without map locations aren't counted, so this isn't the game's own %.</p></div>
+    <div id="miss" style="margin-top:12px"></div>
     <h3>Completion categories</h3><div id="comp"></div>
     <div class="card" style="margin-top:16px"><div class="row"><b style="flex:1">📜 Quests & side jobs</b><b>${pct(qf, qt)}%</b></div>${bar(qf, qt)}
       <p class="muted">${qf} of ${qt} done — side missions, vehicle requests, Bret's target decks and Wyman's car parts that Open GTA 6 Map has located. Not every quest in the game is on the map. Bret's target decks also count toward 100%.</p></div>
@@ -37,6 +38,7 @@ function render(el) {
       box.append(r);
     }
   };
+  import("./upgrades.js").then((u) => { const b = el.querySelector("#miss"); if (b && !b.childNodes.length) u.summaryCard(b); });
   rows(el.querySelector("#comp"), comp.filter((k) => k.group !== "quests").concat(comp.filter((k) => k.group === "quests"))); rows(el.querySelector("#extra"), extra); rows(el.querySelector("#quests"), quests);
 }
 
